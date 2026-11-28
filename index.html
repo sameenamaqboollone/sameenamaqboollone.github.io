@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Sameena Maqbool Lone</title>
+<meta name="description" content="Dr. Sameena Maqbool Lone: molecular biology, cancer biology and plant biotechnology. From plant bioactives to therapies, diagnostics and products.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE confident personal site of a translational biologist: lush, warm, exact
+   IDEA a living lab notebook: plant bioactives travelling to cells, patents and products
+   PICTURE animated DNA double helix across the first screen, plus a plant → molecule → cell drawing
+   COLOUR deep plum ground, carrot orange lead, leaf green support, ivory text; charcoal content pages
+   TYPE Fraunces for display, Inter for text
+   LAYOUT laptop: name left, plant-to-therapy figure right, helix band beneath; phone: stacked */
+:root{color-scheme:dark;--bg:#0d0a10;--surf:#17121c;--surf2:#1e1724;--line:#3a2e46;--ink:#f7f1ea;--mute:#b8aec2;--or:#ff8a3d;--or2:#ffb27a;--gr:#6fdc8c;--gr2:#a9efbd;--pl:#2a1236;--pl2:#3d1a4f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:#0d0a10;color:#f7f1ea;font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.08;text-wrap:balance}
+.serif{font-family:Fraunces,Georgia,serif;letter-spacing:-.01em}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #ff8a3d;outline-offset:2px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(13,10,16,.78);backdrop-filter:saturate(1.4) blur(16px);-webkit-backdrop-filter:saturate(1.4) blur(16px);border-bottom:1px solid rgba(255,138,61,.16)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px 20px;padding:12px max(5vw,16px)}
+.me{font:600 18px Fraunces,Georgia,serif;text-decoration:none;white-space:nowrap;color:#fff}
+.me i{font-style:normal;color:#ff8a3d}
+nav ul{display:flex;gap:3px;list-style:none;margin:0;padding:5px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid rgba(255,138,61,.22);overflow-x:auto;scrollbar-width:none;flex-wrap:nowrap}
+nav ul::-webkit-scrollbar{display:none}
+nav li{flex:none}
+nav ul a{display:block;padding:7px 11px;border-radius:999px;text-decoration:none;font-size:13.5px;font-weight:500;color:#ddd3e4;white-space:nowrap;transition:background .2s,color .2s}
+nav ul a:hover{background:rgba(255,138,61,.13);color:#fff}
+nav ul a[aria-current=page]{background:linear-gradient(135deg,#ffb27a,#ff8a3d);color:#2a0f02;font-weight:700;box-shadow:0 4px 18px rgba(255,138,61,.4)}
+nav ul a[href="#contact"]{border:1px solid rgba(111,220,140,.55);color:#a9efbd}
+nav ul a[href="#contact"][aria-current=page]{background:linear-gradient(135deg,#a9efbd,#6fdc8c);color:#06260f;border-color:transparent}
+@media(max-width:1180px){nav .wrap{flex-direction:column;align-items:stretch}nav ul{align-self:stretch}}
+
+/* views */
+.view{display:none}
+.view.on{display:block}
+.prog{position:fixed;left:0;top:0;height:3px;width:0;z-index:60;background:linear-gradient(90deg,#ff8a3d,#6fdc8c)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding-bottom:0;background:radial-gradient(700px 420px at 10% 0%,rgba(255,138,61,.18),transparent 62%),radial-gradient(700px 480px at 95% 85%,rgba(111,220,140,.14),transparent 60%),linear-gradient(180deg,#2a1236 0%,#120b17 70%,#0d0a10 100%)}
+#spores{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .wrap{position:relative}
+.top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px 56px;align-items:center}
+.hero h1{font:600 clamp(46px,7vw,98px)/.98 Fraunces,Georgia,serif;letter-spacing:-.02em;color:#fff}
+.hero h1 small{display:block;font:500 .38em Inter,sans-serif;letter-spacing:0;color:#ffb27a;margin-bottom:.45em}
+.hero h1 em{font-style:italic;color:#ffb27a}
+.rot{display:flex;align-items:center;gap:10px;margin:22px 0 0;font:600 clamp(16px,1.5vw,19px) Inter,sans-serif;color:#a9efbd;min-height:1.6em}
+.rdot{width:9px;height:9px;border-radius:50%;background:#ff8a3d;box-shadow:0 0 12px #ff8a3d;flex:none;animation:pulse 1.6s ease-in-out infinite}
+.caret{width:2px;height:1.1em;background:#a9efbd;animation:blink 1s steps(1) infinite}
+.role{font-size:clamp(17px,1.5vw,19px);margin:16px 0 0;max-width:46ch;color:#e6dcec}
+.role b{color:#ffb27a;font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid #5a476b;background:#1e1724;color:#f7f1ea;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{border-color:#ff8a3d;color:#fff}
+.btn.pri{background:#fff;color:#2a1236;border-color:#fff}
+.btn.pri:hover{background:#ff8a3d;border-color:#ff8a3d;color:#2a0f02}
+.ptt{margin:0}
+.ptt svg{width:100%;height:auto;display:block;border-radius:18px;border:1.5px solid rgba(255,138,61,.35);background:linear-gradient(160deg,#3d1a4f,#160d1c);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.ptt figcaption{font-size:14px;color:#c9bfd1;margin-top:10px}
+.helix{position:relative;height:clamp(150px,18vw,220px);margin-top:34px;border-top:1px solid rgba(255,138,61,.22)}
+.helix svg{position:absolute;inset:0;width:100%;height:100%}
+.hkey{display:flex;flex-wrap:wrap;gap:6px 22px;padding:12px 0 22px;font-size:14px;color:#c9bfd1}
+.hkey i{display:inline-block;width:18px;height:3px;border-radius:2px;margin-right:8px;vertical-align:4px}
+
+/* page headers */
+.haspage{padding-top:0!important}
+.pagehead{position:relative;overflow:hidden;margin:0 calc(-1*max(5vw,16px)) clamp(30px,4vw,50px);padding:clamp(38px,5vw,60px) max(5vw,16px) clamp(30px,3.5vw,42px);background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px),radial-gradient(800px 380px at 88% 30%,rgba(255,138,61,.2),transparent 62%),linear-gradient(135deg,#3d1a4f 0%,#170c1e 100%);background-size:36px 36px,36px 36px,auto,auto;border-bottom:1px solid rgba(255,138,61,.2);animation:grid 16s linear infinite}
+@keyframes grid{to{background-position:36px 36px,36px 36px,0 0,0 0}}
+.pagehead::after{content:"";position:absolute;left:0;bottom:0;width:35%;height:2px;background:linear-gradient(90deg,transparent,#ff8a3d,#6fdc8c,transparent);animation:sweep 5s linear infinite}
+@keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(300%)}}
+.crumb{margin:0;font-size:14px;color:#c9bfd1}
+.crumb a{text-decoration:none}.crumb a:hover{color:#fff}
+.pagehead h1{font:600 clamp(40px,5.4vw,70px)/1 Fraunces,Georgia,serif;color:#fff;margin-top:10px}
+.subh{font:600 clamp(24px,2.6vw,32px)/1.15 Fraunces,Georgia,serif;color:#fff;margin:48px 0 0}
+.subh:first-child{margin-top:0}
+.note{font-size:14px;color:#b8aec2;margin:8px 0 0}
+
+/* about */
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:30px 56px;align-items:center}
+.say{font:600 clamp(28px,3.3vw,44px)/1.12 Fraunces,Georgia,serif;color:#fff;margin:0}
+.say em{font-style:italic;color:#ffb27a}
+.route{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:relative}
+.route::before{content:"";position:absolute;left:12px;right:12px;top:10px;height:4px;border-radius:2px;background:linear-gradient(90deg,#6fdc8c,#6fdc8c 55%,#ff8a3d)}
+.route li{position:relative;padding:36px 12px 0 0}
+.route .dot{position:absolute;top:0;left:0;width:24px;height:24px;border-radius:50%;background:#0d0a10;border:4px solid #6fdc8c;box-shadow:0 0 14px rgba(111,220,140,.45)}
+.route .here .dot{border-color:#ff8a3d;background:#ff8a3d;box-shadow:0 0 18px rgba(255,138,61,.6);animation:pulse 2.4s ease-in-out infinite}
+.route b{display:block;font:600 19px Fraunces,Georgia,serif;color:#fff}
+.route span{display:block;font-size:14px;color:#c9bfd1}
+.route i{display:block;font-style:normal;font-weight:700;font-size:14px;color:#a9efbd;margin-top:4px}
+.route .here i{color:#ffb27a}
+.tiles{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:40px}
+.card{background:#17121c;border:1.5px solid #3f3150;border-radius:16px;padding:22px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{border-color:#ff8a3d;box-shadow:0 20px 44px rgba(0,0,0,.45),0 0 30px rgba(255,138,61,.12)}
+.card small{display:block;font-size:13.5px;font-weight:700;color:#a9efbd}
+.card h3{font:600 21px/1.2 Fraunces,Georgia,serif;color:#fff;margin:8px 0}
+.card p{margin:0;font-size:15px;color:#d8cfe0}
+.card.hot{background:linear-gradient(145deg,#5a2470,#24102e);border-color:#8a4aa6}
+.card.hot small{color:#ffb27a}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:26px 0 0;padding:0}
+.chips li{padding:7px 13px;border-radius:999px;background:#241b2c;border:1px solid #5a476b;font-size:14px;font-weight:600;color:#fff;transition:transform .25s,box-shadow .25s}
+.chips li:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(255,138,61,.25)}
+.chips li.hot{background:#ff8a3d;border-color:#ff8a3d;color:#2a0f02}
+.chips li.lf{background:#1b3324;border-color:#3f8f5b;color:#c9f5d4}
+.latest{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.latest li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:4px 18px;padding:18px 20px;border-radius:14px;background:#17121c;border:1.5px solid #3f3150}
+.latest time{font:600 17px Fraunces,Georgia,serif;color:#ffb27a;white-space:nowrap}
+.latest b{display:block;color:#fff;font-weight:600}
+.latest span{font-size:14.5px;color:#cfc5d8}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:#6fdc8c;color:#06260f;margin-bottom:6px}
+.tag.o{background:#ff8a3d;color:#2a0f02}
+.tag.p{background:#c99ae0;color:#25092f}
+
+/* research */
+.rs{background:radial-gradient(900px 500px at 85% 0%,rgba(255,138,61,.16),transparent 60%),linear-gradient(180deg,#3d1a4f 0%,#1d0f26 55%,#120a17 100%)}
+.rs h2{font:600 clamp(18px,1.6vw,20px) Inter,sans-serif;color:#ffb27a}
+.big{font:600 clamp(24px,2.7vw,36px)/1.22 Fraunces,Georgia,serif;color:#fff;max-width:36ch;margin:12px 0 0}
+.big em{font-style:italic;color:#a9efbd}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:40px;border-top:2px solid rgba(255,255,255,.18)}
+.flow div{position:relative;padding:18px 16px 0 0}
+.flow div::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:#ff8a3d;animation:ring 4s ease-in-out infinite}
+.flow div:nth-child(2)::before{animation-delay:.8s}.flow div:nth-child(3)::before{animation-delay:1.6s}.flow div:nth-child(4)::before{animation-delay:2.4s}.flow div:nth-child(5)::before{animation-delay:3.2s;background:#6fdc8c}
+.flow b{display:block;color:#fff;font:600 18px Fraunces,Georgia,serif}
+.flow span{font-size:14.5px;color:#dcd2e3}
+.pk{position:relative;height:2px;margin-top:-2px;overflow:visible}
+.pk i{position:absolute;top:-4px;left:0;width:10px;height:10px;border-radius:50%;background:#ffd2b0;box-shadow:0 0 12px #ff8a3d;animation:travel 6s linear infinite}
+.pk i:nth-child(2){animation-delay:-2s;background:#c9f5d4;box-shadow:0 0 12px #6fdc8c}.pk i:nth-child(3){animation-delay:-4s}
+@keyframes travel{from{left:0;opacity:0}8%{opacity:1}92%{opacity:1}to{left:calc(100% - 10px);opacity:0}}
+.pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:44px}
+.pil{background:rgba(18,8,24,.78);border:2px solid #8a4aa6;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:6px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.pil:hover{border-color:#ff8a3d;box-shadow:0 22px 50px rgba(0,0,0,.5)}
+.pfig{margin:-4px -4px 14px;border-radius:12px;background:#0f0814;border:1.5px solid #5a2f6e;padding:10px}
+.pfig svg{width:100%;height:auto;display:block}
+.pil .n{font-size:14px;font-weight:700;color:#ffb27a}
+.pil h3{font:600 23px/1.15 Fraunces,Georgia,serif;color:#fff;margin:2px 0 6px}
+.pil p{margin:0;font-size:15.5px;color:#e1d8e8}
+.pil .out{margin-top:10px;font-size:14px;color:#c9bfd1}
+
+/* publications */
+.ptools{position:sticky;top:64px;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 0;background:rgba(13,10,16,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.tab{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #5a476b;background:#1e1724;color:#fff;font:600 15px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+.tab:hover{border-color:#ff8a3d}
+.tab[aria-pressed=true]{background:#ff8a3d;border-color:#ff8a3d;color:#2a0f02}
+.tab b{font-weight:700;opacity:.75;margin-left:4px}
+.ptools input{flex:1 1 220px;min-height:44px;border-radius:999px;border:1px solid #5a476b;background:#17121c;color:#fff;font:16px Inter,sans-serif;padding:0 18px}
+.ptools input::placeholder{color:#b8aec2}
+.pubs{list-style:none;margin:20px 0 0;padding:0}
+.pub{position:relative;display:grid;grid-template-columns:5em minmax(0,1fr);gap:4px 22px;padding:20px 18px 20px 28px;border-radius:14px;border:1.5px solid #322840;background:#141018;margin-bottom:12px;transition:border-color .25s,background .25s}
+.pub:hover{border-color:#ff8a3d;background:#19131f}
+.pub::before{content:"";position:absolute;left:10px;top:18px;bottom:18px;width:3px;border-radius:3px;background:linear-gradient(#ff8a3d,#6fdc8c);transform:scaleY(0);transform-origin:top;transition:transform .35s}
+.pub:hover::before{transform:scaleY(1)}
+.yr{font:600 22px Fraunces,Georgia,serif;color:#ffb27a;white-space:nowrap}
+.kind{display:block;font:500 13px Inter,sans-serif;color:#c9bfd1;margin-top:2px}
+.pub h3{font:600 18px/1.35 Inter,sans-serif;color:#fff}
+.pid{display:inline-block;font:700 12.5px Inter,sans-serif;padding:2px 8px;border-radius:6px;margin-right:8px;vertical-align:2px;background:#ff8a3d;color:#2a0f02}
+.pid.b{background:#6fdc8c;color:#06260f}.pid.c{background:#c99ae0;color:#25092f}
+.au{margin:6px 0 0;color:#d2c8da;font-size:14.5px}
+.au mark{background:#ff8a3d;color:#2a0f02;font-weight:700;padding:0 5px;border-radius:4px}
+.ve{margin:4px 0 0;font-size:14.5px;color:#ece4f1}
+.ve em{font-style:normal;font-weight:600;color:#fff}
+.if{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;font-size:12.5px;font-weight:700;background:#1b3324;color:#a9efbd;border:1px solid #3f8f5b;white-space:nowrap}
+.pub a{color:#a9efbd;font-size:14px;overflow-wrap:anywhere}
+.empty{padding:20px;color:#c9bfd1}
+
+/* innovation */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.st{padding:20px;border-radius:16px;background:#17121c;border:1.5px solid #3f3150}
+.st b{display:block;font:600 clamp(34px,3.6vw,46px)/1 Fraunces,Georgia,serif;color:#ffb27a}
+.st:nth-child(2n) b{color:#a9efbd}
+.st span{font-size:14.5px;color:#d2c8da}
+.pats{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px;margin-top:18px}
+.pat{position:relative;padding:20px 20px 18px;border-radius:16px;background:#17121c;border:1.5px solid #3f3150;overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
+.pat:hover{border-color:#6fdc8c;box-shadow:0 20px 44px rgba(0,0,0,.45)}
+.pat .seal{position:absolute;right:14px;top:14px;width:46px;height:46px;animation:spin 18s linear infinite}
+.pat h3{font:600 17.5px/1.3 Inter,sans-serif;color:#fff;margin:10px 56px 6px 0}
+.pat p{margin:0;font-size:14.5px;color:#d2c8da}
+.pat .meta{margin-top:10px;font-size:13.5px;color:#a9efbd;font-weight:600}
+.pat.f .meta{color:#ffb27a}
+.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.prod{padding:22px;border-radius:16px;border:1.5px solid #3f3150;background:#17121c;display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:start}
+.prod svg{width:64px;height:64px;animation:floaty 4.5s ease-in-out infinite}
+.prod:nth-child(2n) svg{animation-delay:-2s}
+.prod h3{font:600 20px Fraunces,Georgia,serif;color:#fff}
+.prod p{margin:4px 0 0;font-size:14.5px;color:#d2c8da}
+.cps{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+.cps li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;padding:16px 20px;border-radius:14px;background:#17121c;border:1.5px solid #3f3150}
+.cps b{color:#fff;font-weight:600}
+.cps span{font-size:13.5px;color:#c9bfd1;white-space:nowrap}
+
+/* grants */
+.gtot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px 48px;align-items:start}
+.gtot > div:first-child{position:sticky;top:110px}
+.gtot .num{font:600 clamp(56px,8vw,104px)/1 Fraunces,Georgia,serif;color:#ffb27a}
+.gtot .num small{font-size:.35em;color:#c9bfd1;font-family:Inter,sans-serif;font-weight:500;margin-left:6px}
+.gtot p{margin:10px 0 0;color:#d2c8da;max-width:44ch}
+.bars{display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center}
+.bar .lb{font-size:14.5px;color:#fff;font-weight:600}
+.bar .lb span{display:block;font-weight:400;color:#c9bfd1;font-size:13.5px}
+.bar .amt{font-weight:700;color:#ffb27a;white-space:nowrap;text-align:right}
+.bar .tr{grid-column:1/-1;height:10px;border-radius:6px;background:#241b2c;overflow:hidden}
+.bar .tr i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,#ff8a3d,#ffb27a)}
+.bar:nth-child(2n) .tr i{background:linear-gradient(90deg,#3fae66,#6fdc8c)}
+
+/* journey */
+.line{list-style:none;margin:24px 0 0;padding:0}
+.line li{display:grid;grid-template-columns:12em minmax(0,1fr);gap:4px 28px;padding:0 0 22px;position:relative}
+.line li::before{content:"";position:absolute;left:calc(12em + 26px);top:10px;bottom:-10px;width:2px;background:#4a3a5a}
+.line li:last-child::before{display:none}
+.when{font-weight:700;color:#ffb27a;font-size:15px;white-space:nowrap;padding-top:20px}
+.what{position:relative;margin-left:22px;padding:20px 22px;border-radius:16px;background:#17121c;border:1.5px solid #3f3150}
+.what::before{content:"";position:absolute;left:-29px;top:24px;width:14px;height:14px;border-radius:50%;background:#0d0a10;border:3px solid #6fdc8c}
+.now .what{border-color:#ff8a3d}
+.now .what::before{background:#ff8a3d;border-color:#ff8a3d;animation:ping 2s ease-out infinite}
+.what h3{font:600 20px/1.25 Fraunces,Georgia,serif;color:#fff}
+.what .org{margin:4px 0 0;font-weight:600;color:#a9efbd}
+.what p{margin:6px 0 0;color:#d2c8da;font-size:15px;max-width:76ch}
+.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.ed{padding:22px;border-radius:16px;background:#17121c;border:1.5px solid #3f3150;border-top:4px solid #6fdc8c}
+.ed.gold{background:linear-gradient(145deg,#5a2470,#24102e);border-color:#8a4aa6;border-top-color:#ffcf5a}
+.ed .sc{font:600 clamp(30px,3vw,40px)/1 Fraunces,Georgia,serif;color:#a9efbd}
+.ed.gold .sc{color:#ffcf5a}
+.ed .sc small{font-size:.5em;color:#c9bfd1;font-family:Inter,sans-serif}
+.ed h3{font:600 18px/1.3 Inter,sans-serif;color:#fff;margin:12px 0 4px}
+.ed p{margin:0;font-size:14.5px;color:#d2c8da}
+.ed .y{color:#ffb27a;font-weight:700;margin-top:6px}
+
+/* honours */
+.hl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.hc{position:relative;overflow:hidden;padding:22px;border-radius:16px;background:linear-gradient(145deg,#5a2470,#24102e);border:1.5px solid #8a4aa6}
+.hc::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.13),transparent);animation:sheen 5s ease-in-out infinite}
+.hc:nth-child(2)::after{animation-delay:1.3s}.hc:nth-child(3)::after{animation-delay:2.6s}
+.hc svg{width:48px;height:48px;animation:floaty 4.5s ease-in-out infinite}
+.hc h3{font:600 20px/1.2 Fraunces,Georgia,serif;color:#fff;margin:12px 0 6px}
+.hc p{margin:0;font-size:14.5px;color:#e6dcec}
+.hc .y{display:inline-block;margin-top:10px;font-weight:700;color:#ffcf5a;font-size:14px}
+.aw{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.aw li{display:grid;grid-template-columns:4em minmax(0,1fr);gap:4px 16px;padding:16px 18px;border-radius:14px;background:#17121c;border:1.5px solid #3f3150;transition:border-color .25s}
+.aw li:hover{border-color:#ff8a3d}
+.aw time{font:600 18px Fraunces,Georgia,serif;color:#ffb27a}
+.aw b{display:block;color:#fff;font-weight:600;font-size:15px}
+.aw span{font-size:14px;color:#c9bfd1}
+
+/* talks + service */
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+.tk{padding:18px 20px;border-radius:14px;background:#17121c;border:1.5px solid #3f3150}
+.tk.or{border-left:4px solid #ff8a3d}.tk.gr{border-left:4px solid #6fdc8c}
+.tk b{display:block;color:#fff;font-weight:600}
+.tk span{display:block;font-size:14px;color:#c9bfd1;margin-top:4px}
+.tk time{display:block;font-size:13.5px;font-weight:700;color:#ffb27a;margin-top:6px}
+.tk .award{display:inline-block;width:auto;margin-top:8px;padding:2px 9px;border-radius:999px;background:#ffcf5a;color:#2a1a00;font-size:12.5px;font-weight:700}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.box{padding:22px;border-radius:16px;background:#17121c;border:1.5px solid #3f3150;border-top:4px solid #ff8a3d}
+.box:nth-child(2n){border-top-color:#6fdc8c}
+.box h3{font:600 21px Fraunces,Georgia,serif;color:#fff;margin-bottom:10px}
+.box ul{margin:0;padding:0;list-style:none}
+.box li{padding:9px 0;border-top:1px solid #322840;color:#e6dcec;font-size:15px}
+.box li:first-child{border-top:0;padding-top:0}
+.box li b{color:#fff}
+.box li span{display:block;font-size:13.5px;color:#c9bfd1}
+
+/* contact */
+.contact{position:relative;overflow:hidden;min-height:calc(100svh - 64px);background:radial-gradient(800px 500px at 85% 15%,rgba(255,138,61,.2),transparent 60%),radial-gradient(600px 400px at 0% 100%,rgba(111,220,140,.14),transparent 60%),linear-gradient(180deg,#2a1236,#0d0a10)}
+.cw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px 56px;align-items:center}
+.kick{margin:0;color:#a9efbd;font-weight:700}
+.contact h2{font:600 clamp(46px,6.5vw,88px)/1 Fraunces,Georgia,serif;color:#fff;margin-top:8px}
+.contact h2 em{font-style:italic;color:#ffb27a}
+.contact .lead{color:#e6dcec;font-size:clamp(17px,1.5vw,19px);margin:16px 0 0;max-width:48ch}
+.cmail{display:inline-block;margin-top:24px;font:600 clamp(22px,2.5vw,32px) Fraunces,Georgia,serif;color:#ffb27a;text-decoration:none;border-bottom:2px solid rgba(255,178,122,.4);overflow-wrap:anywhere}
+.cmail:hover{color:#fff;border-color:#fff}
+.locs{display:grid;gap:12px;margin-top:28px}
+.locs div{display:grid;grid-template-columns:16px auto minmax(0,1fr);gap:4px 12px;align-items:center;font-size:15px}
+.locs b{color:#fff}.locs span:last-child{color:#d2c8da}
+.pin{width:12px;height:12px;border-radius:50%;animation:pulse 2.4s ease-in-out infinite}
+.pin.g{background:#6fdc8c;box-shadow:0 0 12px #6fdc8c}.pin.o{background:#ff8a3d;box-shadow:0 0 12px #ff8a3d;animation-delay:1.2s}.pin.p{background:#c99ae0;box-shadow:0 0 12px #c99ae0;animation-delay:.6s}
+.cg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ci{display:flex;flex-direction:column;gap:4px;padding:22px;border-radius:16px;background:#17121c;border:1.5px solid #4a3a5a;text-decoration:none;color:#fff;transition:transform .25s,border-color .25s,box-shadow .25s}
+.ci:first-child,.ci:nth-child(2){grid-column:1/-1}
+.ci svg{width:34px;height:34px;color:#ff8a3d;border-radius:50%;animation:halo 3s ease-out infinite}
+.ci:nth-child(2) svg{color:#6fdc8c;animation-delay:1s}.ci:nth-child(3) svg{color:#c99ae0;animation-delay:2s}
+.ci small{margin-top:14px;color:#b8aec2;font-size:14px}
+.ci strong{font-weight:600;font-size:17px;overflow-wrap:anywhere}
+.ci .mini{margin-top:10px;align-self:flex-start;min-height:36px;padding:0 12px;border-radius:8px;border:1px solid #ff8a3d;background:transparent;color:#ffb27a;font:600 14px Inter,sans-serif;cursor:pointer}
+a.ci:hover,.ci:hover{border-color:#ff8a3d;box-shadow:0 20px 44px rgba(0,0,0,.45)}
+
+.nextv{display:flex;justify-content:flex-end;margin-top:48px}
+.nextv a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:99px;border:1px solid #5a476b;text-decoration:none;font-weight:600;color:#ffb27a}
+.nextv a:hover{border-color:#ff8a3d;color:#fff}
+footer{background:#08060a;color:#a89eb2;font-size:14px;border-top:1px solid #2a2033}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:22px max(5vw,16px)}
+
+/* motion */
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.35)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes ring{0%,70%,100%{box-shadow:0 0 0 0 rgba(255,138,61,0)}20%{box-shadow:0 0 0 9px rgba(255,138,61,.28)}}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(255,138,61,.55)}80%,100%{box-shadow:0 0 0 14px rgba(255,138,61,0)}}
+@keyframes halo{0%{box-shadow:0 0 0 0 rgba(255,138,61,.4)}70%,100%{box-shadow:0 0 0 12px rgba(255,138,61,0)}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-5px) rotate(-4deg)}}
+@keyframes sheen{0%,55%{left:-60%}100%{left:130%}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes drawx{from{transform:scaleX(0)}}
+@keyframes popin{from{transform:scale(0)}}
+.rise{animation:rise .7s cubic-bezier(.2,.7,.2,1) backwards}
+.entering .route::before{transform-origin:left;animation:drawx 1.4s cubic-bezier(.6,0,.2,1) .2s backwards}
+.entering .route .dot{animation:popin .5s cubic-bezier(.3,1.6,.5,1) backwards}
+.entering .route li:nth-child(2) .dot{animation-delay:.6s}.entering .route li:nth-child(3) .dot{animation-delay:1.1s}
+.entering .bar .tr i{transform-origin:left;animation:drawx 1.2s cubic-bezier(.3,.7,.2,1) .3s backwards}
+.entering .tag{animation:popin .45s cubic-bezier(.3,1.6,.5,1) .35s backwards}
+.wipe{position:fixed;inset:0;z-index:40;pointer-events:none;background:linear-gradient(100deg,transparent 0%,transparent 30%,rgba(255,138,61,.2) 48%,rgba(111,220,140,.16) 55%,transparent 72%);transform:translateX(-110%)}
+.wipe.go{animation:wipe .75s cubic-bezier(.6,0,.3,1)}
+@keyframes wipe{from{transform:translateX(-110%)}to{transform:translateX(110%)}}
+.spot{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(255,138,61,.08),transparent 65%);opacity:0;transition:opacity .4s}
+
+@media(max-width:980px){.pillars,.svc{grid-template-columns:minmax(0,1fr)}.hl,.prods{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.edu{grid-template-columns:repeat(2,minmax(0,1fr))}.flow{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:28px}.tiles{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.top,.ab,.gtot,.cw,.latest,.aw,.cols2{grid-template-columns:minmax(0,1fr)}.line li{grid-template-columns:minmax(0,1fr)}.line li::before{display:none}.when{padding:0}.what{margin-left:0}.what::before{display:none}.ptools{top:96px}}
+@media(max-width:560px){.hl,.prods,.edu,.stats,.cg{grid-template-columns:minmax(0,1fr)}.ci:first-child{grid-column:auto}.flow{grid-template-columns:minmax(0,1fr)}.pub{grid-template-columns:minmax(0,1fr)}.yr{display:flex;gap:10px;align-items:baseline}.route{grid-template-columns:minmax(0,1fr);gap:16px}.route::before{left:10px;right:auto;top:10px;bottom:10px;width:4px;height:auto;background:#6fdc8c}.route li{padding:0 0 0 40px}.latest li{grid-template-columns:minmax(0,1fr)}.cps li{grid-template-columns:minmax(0,1fr)}.prod{grid-template-columns:48px minmax(0,1fr)}.prod svg{width:48px;height:48px}}
+@media(hover:none){.spot{display:none}}
+@media(max-width:560px){.pk{display:none}.flow{border-top:0}.flow div{padding-left:26px}.flow div::before{top:22px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#spores,.spot{display:none}}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div><div class="wipe" id="wipe"></div><div class="spot" id="spot"></div>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="me" href="#home">Dr. Sameena <i>M.</i> Lone</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#innovation">Patents &amp; Products</a></li>
+      <li><a href="#grants">Grants</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#honours">Honours</a></li>
+      <li><a href="#talks">Talks</a></li>
+      <li><a href="#service">Service</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header id="home" class="band hero view">
+  <canvas id="spores" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1><small>Dr.</small>Sameena <em>Maqbool</em> Lone</h1>
+        <p class="rot" aria-live="polite"><span class="rdot"></span><span id="rot">Cancer biology</span><span class="caret"></span></p>
+        <p class="role">I turn <b>plant bioactives</b> into evidence, and evidence into <b>therapies, diagnostics and products</b>, across molecular biology, cancer biology and plant biotechnology.</p>
+        <div class="cta"><a class="btn pri" href="#research">Explore research</a><a class="btn" href="#publications">Publications</a><a class="btn" href="#contact">Get in touch</a></div>
+      </div>
+      <figure class="ptt">
+        <svg viewBox="0 0 420 300" role="img" aria-label="From plant to molecule to cell">
+          <defs><radialGradient id="cellg" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#ffd2b0"/><stop offset="1" stop-color="#ff8a3d"/></radialGradient></defs>
+          <g transform="translate(20 70)">
+            <path d="M60 170C60 110 70 60 60 20" stroke="#6fdc8c" stroke-width="3" fill="none"/>
+            <path d="M60 40C20 30 6 70 20 96C46 100 66 74 60 40Z" fill="#6fdc8c"/>
+            <path d="M62 80C104 66 118 104 102 128C76 132 58 108 62 80Z" fill="#3fae66"/>
+            <path d="M60 40C40 60 30 78 20 96M62 80C80 96 92 112 102 128" stroke="#0f3d1f" stroke-width="1.6" fill="none" opacity=".6"/>
+            <path d="M44 172h36l-6 22H50z" fill="#c99ae0"/>
+          </g>
+          <path class="arr" d="M138 150H176" stroke="#ffb27a" stroke-width="2.5" stroke-dasharray="5 5"/><path d="M176 144l8 6-8 6" fill="#ffb27a"/>
+          <g transform="translate(232 150)" class="mol">
+            <g stroke="#f7f1ea" stroke-width="2.2" fill="none"><path d="M0 -30L26 -15V15L0 30L-26 15V-15Z"/><path d="M26 -15L48 -28M-26 15L-48 28M0 30V52"/></g>
+            <g fill="#ff8a3d"><circle cx="48" cy="-28" r="6"/><circle cx="-48" cy="28" r="6"/></g><circle cx="0" cy="52" r="6" fill="#6fdc8c"/>
+          </g>
+          <path class="arr" d="M290 150H318" stroke="#a9efbd" stroke-width="2.5" stroke-dasharray="5 5"/><path d="M318 144l8 6-8 6" fill="#a9efbd"/>
+          <g transform="translate(366 150)">
+            <circle r="40" fill="url(#cellg)" opacity=".9"/><circle r="40" fill="none" stroke="#ffd2b0" stroke-width="2"/>
+            <circle cx="-6" cy="-4" r="15" fill="#5a2470"/><circle cx="-9" cy="-8" r="5" fill="#c99ae0"/>
+            <g fill="#2a1236" opacity=".55"><circle cx="18" cy="16" r="3.5"/><circle cx="22" cy="-18" r="3"/><circle cx="-20" cy="22" r="2.5"/></g>
+          </g>
+          <g font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="#f7f1ea" text-anchor="middle"><text x="80" y="290">Plant</text><text x="232" y="290">Bioactive</text><text x="366" y="290">Cell</text></g>
+          <g font-family="Inter,sans-serif" font-size="12.5" fill="#c9bfd1" text-anchor="middle"><text x="232" y="40">extract · profile · test</text></g>
+        </svg>
+        <figcaption>From plant bioactives to anticancer and anti-fibrotic evidence</figcaption>
+      </figure>
+    </div>
+    <div class="helix" aria-label="Animated DNA double helix"><svg id="helix" aria-hidden="true"></svg></div>
+    <div class="hkey"><span><i style="background:#ff8a3d"></i>Strand 1</span><span><i style="background:#6fdc8c"></i>Strand 2</span><span><i style="background:#f7f1ea"></i>Base pairs</span><span>108 DNA sequences registered in NCBI</span></div>
+  </div>
+</header>
+
+<section id="about" class="view band">
+  <div class="wrap">
+    <div class="ab">
+      <div><p class="note" style="margin:0 0 10px;color:#a9efbd;font-weight:700">About</p><p class="say">Where <em>plant science</em> meets <em>cancer biology</em>, and ideas become products.</p></div>
+      <ol class="route" aria-label="Journey">
+        <li><span class="dot"></span><b>Srinagar, J&amp;K, India</b><span>B.Sc., M.Sc., Ph.D., SKUAST-Kashmir</span><i>2014</i></li>
+        <li><span class="dot"></span><b>Guwahati, Assam, India</b><span>Postdoctoral Fellow, IIT Guwahati</span><i>2025</i></li>
+        <li class="here"><span class="dot"></span><b>Gifu, Japan</b><span>LOTUS ASPIRE Fellow, Gifu University</span><i>2027</i></li>
+      </ol>
+    </div>
+    <div class="tiles">
+      <div class="card hot"><small>Now</small><h3>Institute Post-Doctoral Fellow, IIT Guwahati</h3><p>Developing and mechanistically evaluating a novel polyherbal formulation for oral submucous fibrosis (OSMF).</p></div>
+      <div class="card"><small>Ph.D., Gold Medal</small><h3>Vegetable Science, SKUAST-Kashmir</h3><p>Morpho-molecular characterization and nutraceutical profiling of carrot genotypes (Daucus spp.). Best Ph.D. Thesis award.</p></div>
+      <div class="card"><small>Next</small><h3>LOTUS ASPIRE Fellow, Gifu University</h3><p>Cancer biology, molecular biology and plant biotechnology in Japan, 2027–2029.</p></div>
+    </div>
+    <ul class="chips" aria-label="Research interests">
+      <li class="hot">Cancer &amp; molecular biology</li><li class="lf">Plant biotechnology &amp; molecular breeding</li><li>Nutraceutical &amp; bioactive discovery</li><li>Translational research</li><li>Mammalian cell culture &amp; anticancer assays</li><li>PCR-based diagnostics &amp; gene expression</li><li>Genetic diversity &amp; characterization</li>
+    </ul>
+    <h2 class="subh">Latest</h2>
+    <ol class="latest" id="latest"></ol>
+  </div>
+</section>
+
+<section id="research" class="view band rs">
+  <div class="wrap">
+    <h2>Research</h2>
+    <p class="big">Plants hold molecules that can <em>protect, heal and diagnose</em>. My work finds them, proves what they do in cells, and carries them into patents, products and the clinic.</p>
+    <div class="flow" aria-label="How the work flows">
+      <div><b>Discover</b><span>Characterize germplasm and genetic diversity</span></div>
+      <div><b>Profile</b><span>Extract and measure bioactive and nutraceutical compounds</span></div>
+      <div><b>Test</b><span>Antioxidant and anticancer assays in human cell lines</span></div>
+      <div><b>Understand</b><span>Gene and protein expression to explain how they work</span></div>
+      <div><b>Deliver</b><span>Formulations, diagnostic devices, patents and products</span></div>
+    </div>
+    <div class="pk" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="pillars">
+      <article class="pil">
+        <div class="pfig"><svg viewBox="0 0 440 230" role="img" aria-label="Dose-response curve beside a well plate">
+          <g transform="translate(20 20)"><rect width="170" height="120" rx="10" fill="#1d1124" stroke="#8a4aa6" stroke-width="1.5"/>
+          <g id="wells"></g></g>
+          <text x="105" y="170" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#c9bfd1">Cell-based assay plate</text>
+          <g transform="translate(230 20)"><path d="M0 0V140H190" stroke="#f7f1ea" stroke-width="1.5" fill="none" opacity=".6"/>
+          <path class="drawp" d="M4 18C60 18 80 22 100 70S150 132 186 134" stroke="#ff8a3d" stroke-width="3" fill="none"/>
+          <g fill="#ffd2b0"><circle cx="20" cy="18" r="4"/><circle cx="60" cy="20" r="4"/><circle cx="95" cy="62" r="4"/><circle cx="125" cy="108" r="4"/><circle cx="170" cy="132" r="4"/></g>
+          <path d="M100 0V140" stroke="#6fdc8c" stroke-width="1.4" stroke-dasharray="4 4"/><text x="106" y="12" font-family="Inter,sans-serif" font-size="12.5" fill="#a9efbd">IC50</text></g>
+          <g font-family="Inter,sans-serif" font-size="12.5" fill="#c9bfd1"><text x="330" y="182" text-anchor="middle">Extract dose</text><text x="236" y="16">Cell viability</text></g>
+          <g font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="#f7f1ea"><text x="20" y="210">Prostate C4-2 · Lung A549 · Oral fibrosis models</text></g>
+        </svg></div>
+        <span class="n">Cancer biology</span>
+        <h3>Plant compounds against cancer and fibrosis</h3>
+        <p>Antioxidant and anticancer activity of carrot (Daucus) extracts in prostate (C4-2) and lung (A549) cancer cells, flavokawains in the tumour microenvironment, and a polyherbal mucoadhesive patch for oral submucous fibrosis.</p>
+        <p class="out">Journal of Ethnopharmacology 2025 · Cancers (MDPI) 2026 · OSMF patch patent 2026</p>
+      </article>
+      <article class="pil">
+        <div class="pfig"><svg viewBox="0 0 440 230" role="img" aria-label="Gel bands beside a dendrogram of genotypes">
+          <g transform="translate(20 20)"><rect width="170" height="150" rx="8" fill="#120a17" stroke="#3f8f5b" stroke-width="1.5"/>
+          <g id="gel"></g></g>
+          <text x="105" y="200" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#c9bfd1">PCR / ITS marker bands</text>
+          <g transform="translate(220 26)" stroke="#a9efbd" stroke-width="2" fill="none">
+          <path d="M0 10H40V40H70M40 40V70H0M70 40V100H110M70 100H0M110 100V130H150M110 130V160H0M150 130H200M110 160H200"/></g>
+          <g fill="#6fdc8c"><circle cx="220" cy="36" r="5"/><circle cx="220" cy="96" r="5"/><circle cx="220" cy="126" r="5"/><circle cx="220" cy="186" r="5"/></g>
+          <g fill="#ff8a3d"><circle cx="420" cy="156" r="5"/><circle cx="420" cy="186" r="5"/></g>
+          <text x="330" y="222" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#c9bfd1">Genetic diversity dendrogram</text>
+        </svg></div>
+        <span class="n">Plant biotechnology</span>
+        <h3>Genetic diversity and molecular breeding</h3>
+        <p>Morphological, biochemical and ITS-based genetic diversity of carrot and sea buckthorn, heterosis and combining ability in cherry tomato, and tissue-culture propagation, with 108 DNA sequences registered in NCBI.</p>
+        <p class="out">Plant Biotechnology Reports 2025 · Molecular Biology Reports 2022 · Indian J. Agricultural Sciences 2025</p>
+      </article>
+      <article class="pil">
+        <div class="pfig"><svg viewBox="0 0 440 230" role="img" aria-label="Antioxidant bars and a molecule">
+          <g transform="translate(24 24)"><path d="M0 0V160H220" stroke="#f7f1ea" stroke-width="1.5" fill="none" opacity=".6"/>
+          <g class="bars2"><rect x="16" y="70" width="30" height="90" rx="4" fill="#ff8a3d"/><rect x="62" y="40" width="30" height="120" rx="4" fill="#ffb27a"/><rect x="108" y="96" width="30" height="64" rx="4" fill="#6fdc8c"/><rect x="154" y="20" width="30" height="140" rx="4" fill="#ff8a3d"/></g></g>
+          <text x="134" y="210" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#c9bfd1">Antioxidant capacity by genotype</text>
+          <g transform="translate(350 104)" class="mol"><g stroke="#f7f1ea" stroke-width="2" fill="none"><path d="M0 -26L22 -13V13L0 26L-22 13V-13Z"/><path d="M22 -13L42 -24M-22 13L-42 24M0 -26V-46"/></g><g fill="#6fdc8c"><circle cx="42" cy="-24" r="6"/><circle cx="-42" cy="24" r="6"/></g><circle cx="0" cy="-46" r="6" fill="#ff8a3d"/></g>
+          <text x="350" y="186" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#c9bfd1">Bioactive compound</text>
+        </svg></div>
+        <span class="n">Nutraceuticals</span>
+        <h3>Bioactive and nutraceutical discovery</h3>
+        <p>Biochemical and nutraceutical profiling of vegetables, from carotenoid-rich carrot genotypes to herbal formulations for diabetes, blood pressure, anxiety and PCOS.</p>
+        <p class="out">DiabetIxPro herbal capsule patent 2024 · six commercialized herbal products</p>
+      </article>
+      <article class="pil">
+        <div class="pfig"><svg viewBox="0 0 440 230" role="img" aria-label="Diagnostic strip and handheld device">
+          <g transform="translate(30 40)"><rect width="200" height="44" rx="10" fill="#f7f1ea"/><rect x="12" y="10" width="40" height="24" rx="5" fill="#c99ae0"/>
+          <rect class="lineA" x="100" y="8" width="6" height="28" rx="2" fill="#ff8a3d"/><rect class="lineB" x="130" y="8" width="6" height="28" rx="2" fill="#6fdc8c"/>
+          <text x="100" y="66" font-family="Inter,sans-serif" font-size="12.5" fill="#c9bfd1">Dual-parameter strip</text></g>
+          <g transform="translate(290 24)"><rect width="110" height="170" rx="20" fill="#1d1124" stroke="#ffb27a" stroke-width="2"/><rect x="14" y="18" width="82" height="70" rx="8" fill="#0f0814"/>
+          <path class="ecg" d="M20 56H38L44 36L52 76L58 50L64 56H90" stroke="#6fdc8c" stroke-width="2.4" fill="none"/>
+          <circle cx="55" cy="126" r="22" fill="none" stroke="#ff8a3d" stroke-width="2"/><circle cx="55" cy="126" r="8" fill="#ff8a3d"/></g>
+          <text x="345" y="218" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#c9bfd1">AI-guided diagnostic device</text>
+          <g transform="translate(60 150)"><circle r="26" fill="none" stroke="#a9efbd" stroke-width="2"/><g stroke="#a9efbd" stroke-width="2"><path d="M0 -26V26M-26 0H26M-18 -18L18 18M18 -18L-18 18"/></g><circle r="7" fill="#ff8a3d"/></g>
+          <text x="150" y="156" font-family="Inter,sans-serif" font-size="12.5" fill="#c9bfd1">Multi-sector kit</text>
+        </svg></div>
+        <span class="n">Translation</span>
+        <h3>Diagnostics, devices and products</h3>
+        <p>Health diagnostic strips and kits, a leaf-inspired bioelectronic sensor, an AI-guided diagnostic device, field DNA visualization, and India's first aquatic-flora tissue-culture medium for potato.</p>
+        <p class="out">11 granted patents · 4 filed · 3 copyrights · startup recognition</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="publications" class="view band">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <div class="ptools">
+      <button class="tab" type="button" data-f="all" aria-pressed="true">All<b id="n-all"></b></button>
+      <button class="tab" type="button" data-f="a" aria-pressed="false">Articles<b id="n-a"></b></button>
+      <button class="tab" type="button" data-f="b" aria-pressed="false">Books<b id="n-b"></b></button>
+      <button class="tab" type="button" data-f="c" aria-pressed="false">Chapters<b id="n-c"></b></button>
+      <input id="q" type="search" placeholder="Search titles, journals, co-authors" aria-label="Search publications">
+    </div>
+    <ol class="pubs" id="pubs"></ol>
+  </div>
+</section>
+
+<section id="innovation" class="view band">
+  <div class="wrap">
+    <h2>Patents &amp; Products</h2>
+    <div class="stats">
+      <div class="st"><b>11</b><span>Patents granted</span></div>
+      <div class="st"><b>4</b><span>Patent applications filed</span></div>
+      <div class="st"><b>6</b><span>Commercialized products</span></div>
+      <div class="st"><b>3</b><span>Copyrights granted</span></div>
+    </div>
+    <h3 class="subh">Granted patents</h3>
+    <div class="pats" id="pg"></div>
+    <h3 class="subh">Filed</h3>
+    <div class="pats" id="pf"></div>
+    <h3 class="subh">Commercialized innovations</h3>
+    <div class="prods" id="prods"></div>
+    <h3 class="subh">Copyrights</h3>
+    <ul class="cps">
+      <li><b>Advanced Adaptive Agricultural Research Efficiency (A3RE Model): A Holistic Approach to Agricultural Innovation</b><span>LD-3869/2025-CO/L · Granted</span></li>
+      <li><b>PEAK Agricultural Extension Model: Comprehensive Implementation Framework and Detailed Studies</b><span>LD-21779/2025-CO · Granted</span></li>
+      <li><b>Scientific Inquiry for Lifelong Learning (SILL): A Cyclical Approach to Community-Based Scientific Literacy</b><span>LD-22626/2025-CO · Granted</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="grants" class="view band">
+  <div class="wrap">
+    <h2>Grants</h2>
+    <div class="gtot">
+      <div><div class="num">$107K<small>approx.</small></div><p>Competitive research and innovation funding secured to date across eight projects, from DBT-BIRAC, DST, NABARD, MoHUA and RKVY-RAFTAAR.</p></div>
+      <div class="bars" id="bars"></div>
+    </div>
+  </div>
+</section>
+
+<section id="journey" class="view band">
+  <div class="wrap">
+    <h2>Journey</h2>
+    <h3 class="subh">Experience</h3>
+    <ol class="line">
+      <li class="now"><div class="when">Jan 2027 – 2029</div><div class="what"><h3>LOTUS ASPIRE Fellow</h3><p class="org">Gifu University, Japan</p><p>Cancer biology, molecular biology and plant biotechnology, under the LOTUS ASPIRE Fellowship of JST.</p></div></li>
+      <li><div class="when">Nov 2025 – Dec 2026</div><div class="what"><h3>Institute Post-Doctoral Fellow (IPDF)</h3><p class="org">IIT Guwahati, Assam</p><p>Directs an independent programme developing and mechanistically evaluating a novel polyherbal formulation for oral submucous fibrosis: compound extraction and characterization, cell-based bioassays, and gene and protein expression analysis. Writes research and review articles, book chapters and competitive grant proposals.</p></div></li>
+      <li><div class="when">Jul 2025 – Oct 2025</div><div class="what"><h3>Project Associate-II</h3><p class="org">Division of Fruit Science, SKUAST-Kashmir</p><p>Molecular and biochemical experiments: DNA/RNA extraction, PCR and marker-based genetic characterization, HRM analysis, genetic diversity and nutraceutical profiling of horticultural crops.</p></div></li>
+      <li><div class="when">Feb 2025 – Jun 2025</div><div class="what"><h3>Scientific Administrative Assistant</h3><p class="org">Division of Fruit Science, SKUAST-Kashmir</p><p>Innovation and technology development, patent and prior-art assessment, PPV&amp;FRA plant variety documentation, and coordination of research projects.</p></div></li>
+      <li><div class="when">May 2024 – Feb 2025</div><div class="what"><h3>Research Fellow</h3><p class="org">Division of Fruit Science, SKUAST-Kashmir</p><p>Laboratory and field experiments, farmer-oriented technology dissemination, grant proposals and manuscripts; mentored postgraduate and Ph.D. students and taught undergraduate Biotechnology and Plant Breeding.</p></div></li>
+    </ol>
+    <h3 class="subh">Education</h3>
+    <div class="edu">
+      <div class="ed gold"><div class="sc">9.24<small>/10</small></div><h3>Ph.D. Vegetable Science (Gold Medalist)</h3><p>SKUAST-Kashmir · Vegetable genetics, plant breeding, plant biotechnology and biochemistry. Thesis on morpho-molecular characterization and nutraceutical profiling of carrot genotypes (Daucus spp.).</p><p class="y">2021 – 2024</p></div>
+      <div class="ed"><div class="sc">8.98<small>/10</small></div><h3>M.Sc. Horticulture (Vegetable Science)</h3><p>SKUAST-Kashmir · Thesis on heterosis and combining ability in cherry tomato (Solanum spp.).</p><p class="y">2018 – 2021</p></div>
+      <div class="ed"><div class="sc">8.85<small>/10</small></div><h3>B.Sc. (Hons.) Horticulture</h3><p>SKUAST-Kashmir.</p><p class="y">2014 – 2018</p></div>
+      <div class="ed"><div class="sc">56.89<small>%</small></div><h3>ASRB NET (ICAR)</h3><p>Agricultural Scientists Recruitment Board, New Delhi · Vegetable Science.</p><p class="y">2023</p></div>
+      <div class="ed"><div class="sc">IPDF</div><h3>Postdoctoral Fellowship</h3><p>IIT Guwahati · Cancer biology, molecular biology and plant biotechnology. Satisfactory.</p><p class="y">2025 – 2026</p></div>
+      <div class="ed"><div class="sc">JST</div><h3>LOTUS ASPIRE Fellowship</h3><p>Gifu University, Japan · Cancer biology, molecular biology and plant biotechnology.</p><p class="y">2027 – 2029</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="honours" class="view band">
+  <div class="wrap">
+    <h2>Honours</h2>
+    <div class="hl">
+      <div class="hc"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="20" r="14" fill="#ffcf5a"/><path d="M16 32l-4 12 12-6 12 6-4-12" fill="#ff8a3d"/><circle cx="24" cy="20" r="7" fill="#2a1236"/></svg><h3>Gold Medal, Ph.D.</h3><p>Faculty of Horticulture, SKUAST-Kashmir.</p><span class="y">2026</span></div>
+      <div class="hc"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="6" width="28" height="36" rx="3" fill="#f7f1ea"/><path d="M16 16h16M16 22h16M16 28h10" stroke="#2a1236" stroke-width="2.5"/><circle cx="34" cy="38" r="8" fill="#ffcf5a"/></svg><h3>Dwarika Nath Memorial Award</h3><p>Best Ph.D. Thesis, Indian Society of Vegetable Science (ICAR-IIVR), at the 44th AICRP (VC) meeting, Hyderabad.</p><span class="y">2026</span></div>
+      <div class="hc"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="#ff8a3d"/><path d="M24 12l3.5 7.5 8 1-6 5.5 1.6 8L24 30l-7.1 4 1.6-8-6-5.5 8-1z" fill="#fff"/></svg><h3>Top Emerging Startup of the Year</h3><p>J&amp;K Startup Awards-2025 by JKEDI, presented by the Chief Minister of Jammu &amp; Kashmir.</p><span class="y">2026</span></div>
+    </div>
+    <h3 class="subh">Fellowships</h3>
+    <ul class="aw" id="fel"></ul>
+    <h3 class="subh">Awards and recognition</h3>
+    <ul class="aw" id="awl"></ul>
+  </div>
+</section>
+
+<section id="talks" class="view band">
+  <div class="wrap">
+    <h2>Talks</h2>
+    <h3 class="subh">Oral presentations</h3><div class="cols2" id="orals"></div>
+    <h3 class="subh">Poster presentations</h3><div class="cols2" id="posters"></div>
+    <h3 class="subh">Conferences attended</h3><div class="cols2" id="confs"></div>
+    <h3 class="subh">Trainings and workshops</h3><div class="cols2" id="trains"></div>
+  </div>
+</section>
+
+<section id="service" class="view band">
+  <div class="wrap">
+    <h2>Service</h2>
+    <div class="svc">
+      <div class="box"><h3>Peer review</h3><ul><li><b>Scientific Reports</b><span>Springer Nature · 2025 – present</span></li><li><b>BMC Plant Biology</b><span>Springer Nature · 2025 – present</span></li><li><b>Discover Plants</b><span>Springer Nature · 2025 – present</span></li></ul></div>
+      <div class="box"><h3>Teaching and mentoring</h3><ul><li><b>Undergraduate teaching</b><span>Biotechnology and Plant Breeding, SKUAST-Kashmir (May 2024 – Nov 2025)</span></li><li><b>Research mentoring</b><span>Postgraduate and Ph.D. students in molecular breeding and biotechnology (Aug 2022 – Nov 2025)</span></li><li><b>Farmer training, Ganderbal and Pulwama</b><span>Organic potato planting material through tissue culture (JKSTIC)</span></li><li><b>Waste to Wealth training</b><span>Management of aquatic wastes, “Ek Kadam Swachta Ki Ore” (JKSTIC)</span></li></ul></div>
+      <div class="box"><h3>Memberships</h3><ul><li><b>Cancer Research Foundation North-East India (CRF-NEI)</b><span>2026</span></li><li><b>Indian Journal of Agricultural Sciences</b><span>2024 · Membership No. RI17039</span></li><li><b>Society for Community Mobilization for Sustainable Development</b><span>SKUAST-Jammu, 2022 · Membership No. 1434</span></li></ul></div>
+      <div class="box"><h3>Community</h3><ul><li><b>Kashmir Youth Web</b><span>Volunteer: scholarships, digital skills, youth empowerment (since 2023)</span></li><li><b>Global Human Rights Trust</b><span>Secretary, Research and Analysis Department (since 2025)</span></li><li><b>Save Indian Family Foundation</b><span>Volunteer (since 2023)</span></li><li><b>Campus life</b><span>University cultural festivals and plantation drives</span></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="view band contact">
+  <div class="wrap cw">
+    <div>
+      <p class="kick">Contact</p>
+      <h2>Let's <em>collaborate</em>.</h2>
+      <p class="lead">Open to collaboration on plant-derived therapeutics, cancer and fibrosis biology, molecular diagnostics, and translating research into products.</p>
+      <a class="cmail" href="mailto:sameenalone77@gmail.com">sameenalone77@gmail.com</a>
+      <div class="cta"><button class="btn pri" type="button" data-copy="sameenalone77@gmail.com">Copy email</button></div>
+      <div class="locs">
+        <div><span class="pin g"></span><b>Roots</b><span>Srinagar, Jammu &amp; Kashmir, India</span></div>
+        <div><span class="pin p"></span><b>Now</b><span>IIT Guwahati, Assam, India</span></div>
+        <div><span class="pin o"></span><b>From 2027</b><span>Gifu University, Japan</span></div>
+      </div>
+    </div>
+    <div class="cg">
+      <a class="ci" href="mailto:sameenalone77@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6.5L12 13l8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><small>Email</small><strong>sameenalone77@gmail.com</strong></a>
+      <a class="ci" href="mailto:drsameenalone95@iitg.ac.in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6 11.2V16c2 2 10 2 12 0v-4.8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><small>Institute email</small><strong>drsameenalone95@iitg.ac.in</strong></a>
+      <div class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><small>Based at</small><strong>IIT Guwahati, Assam, India</strong></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 Dr. Sameena Maqbool Lone</span><span>Srinagar · Guwahati · Gifu</span></div></footer>
+
+<script>
+{
+  const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
+  const RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- data ---------- */
+  const LATEST = [
+    ['Oct 2026','Patent','o','Two design patents granted','Leaf-inspired bioelectronic sensor device (29 Oct) and bi-directional health diagnostic strip (22 Oct).'],
+    ['Oct 2026','Poster','p','Posters at IBSHE-2026 and IBSD 2026','A polyherbal mucoadhesive strategy and a computational-biological roadmap against oral submucous fibrosis.'],
+    ['2026','Award','','Best Ph.D. Thesis and Gold Medal','Dwarika Nath Memorial Award (ISVS) and Ph.D. Gold Medal, SKUAST-Kashmir.'],
+    ['2026','Paper','p','Review in Cancers (MDPI)','Reprogramming tumorigenesis and the tumour microenvironment with flavokawains.'],
+    ['FY 2026','Fellowship','o','LOTUS ASPIRE Fellowship (JST)','Joining Gifu University, Japan, in 2027.'],
+    ['2026','Startup','','Top Emerging Startup of the Year','J&K Startup Awards-2025, JKEDI.']
+  ];
+  const A = [
+    [2026,'Nath, P., Aswani, B.S., BharathwajChetty, B., Lone, S., Hegde, M., Kaul, S.C., Hirano, K., Wadhwa, R., & Kunnumakkara, A.B.','Reprogramming tumorigenesis and the tumor microenvironment with flavokawains','Cancers (MDPI)','18(14), 2211','https://doi.org/10.3390/cancers18142211','4.80'],
+    [2025,'Lone, S., Narayan, S., Masoodi, K.Z., Malik, M., Khan, F.A., Alwutayd, K.M., Vlădulescu, C., Do, M.C., Hussain, K.','A comprehensive morphological, biochemical, and internal transcribed spacer-based genetic diversity analysis of Daucus spp. genotypes','Plant Biotechnology Reports','19, 495–516','https://doi.org/10.1007/s11816-025-00998-6','1.60'],
+    [2025,'Lone, S., Narayan, S., Hussain, K., Malik, M., Yadav, S.K., Khan, F.A., Safa, A., Ahmad, A., & Masoodi, K.Z.','Investigating the antioxidant and anticancer potential of Daucus spp. extracts against human prostate cancer cell line C4-2, and lung cancer cell line A549','Journal of Ethnopharmacology','337(Pt 2), 118855','https://doi.org/10.1016/j.jep.2024.118855','5.40'],
+    [2025,'Lone, S., Narayan, S., Hussain, K., Masoodi, K.Z., Khan, F.A., Malik, M.A., Yadav, S.K., Nazir, N., Maqbool, M., Narayan, R.','Evaluation of quantitative and quality traits in diverse carrot (Daucus carota) genotypes to identify high-performing inbred lines for breeding programmes','The Indian Journal of Agricultural Sciences','95(4), 406–412','https://doi.org/10.56093/ijas.v95i4.158859','0.90'],
+    [2025,'Nabi, J., Narayan, S., Bhat, T.A., Lone, S., Bharti, N., Malik, A.A., Khan, F.A.','Response of parthenocarpic cucumber (Cucumis sativus L.) to fertigation and pruning systems under polyhouse conditions in Kashmir','International Journal of Research in Agronomy','8(9), 1111–1116','https://www.doi.org/10.33545/2618060X.2025.v8.i9o.3905',''],
+    [2024,'Lone, S., Narayan, S., Hussain, K., Masoodi, K.Z., Khan, F.A., Malik, M.A., Yadav, S.K., Nazir, N., Wani, O.A.','Genetic characterization and association analysis of carrot (Daucus carota L.) germplasm for crop enhancement and sustainable agriculture','Journal of Community Mobilization and Sustainable Development','19 (Seminar Special), 284–298','https://www.doi.org/10.5958/2231-6736.2024.00083.8','0.98'],
+    [2024,'Lone, S., Narayan, S., Gulzar, I., Asatha, Bharti, N., & Khan, F.A.','Integrating biotechnology and artificial intelligence in vegetable crop improvement: A comprehensive review','Biotech Today','14(2), 29–36','https://www.doi.org/10.5958/2322-0996.2024.00012.X',''],
+    [2023,'Hussain, K., Lone, S., Narayan, S., Malik, A.','Heterosis studies in cherry tomato for fruit yield and yield-attributing traits in open and protected environments','Journal of Community Mobilization and Sustainable Development','18(1), 193–200','https://indianjournals.com/api/article-view/jcmsd-18-1-029','0.98'],
+    [2023,'Lone, S., Hussain, K., Malik, A., Lone, M.','Combining ability studies in cherry tomato for various quality traits in open and protected conditions','Journal of Community Mobilization and Sustainable Development','18 (Special), 794–805','','0.98'],
+    [2023,'Lone, S., & Hussain, K.','Smart breeding in vegetable crops: A review','AgriGate – International e-Magazine','3(8), 387','',''],
+    [2023,'Lone, S., & Hussain, K.','Smart techniques for the conservation and management of plant genetic resources: Indian scenario','AgriGate – International e-Magazine','3(9), 51','',''],
+    [2023,'Lone, S., & Hussain, K.','Impact of Covid-19 pandemic on vegetable production: Think smarter to survive better','AgriGate – International e-Magazine','3(9), 51','',''],
+    [2022,'Haq, S.A.U., Mir, M.A., Lone, S.M., Banoo, A., Shafi, F., Mir, S.A., Bhat, J.I.A., Rashid, R., Wani, S.H., Masoodi, T.H., Khan, M.N., Nehvi, F.A., & Masoodi, K.Z.','Explicating genetic diversity based on ITS characterization and determination of antioxidant potential in sea buckthorn (Hippophae spp.)','Molecular Biology Reports','49(6), 5229–5240','https://doi.org/10.1007/s11033-021-06619-z','2.80'],
+    [2022,'Lone, S., Hussain, K., Malik, A., Masoodi, K.Z., Dar, Z.A., Nazir, N., Zahed, Z., Ali, G.','Combining ability studies in cherry tomato for yield and yield-attributing traits in open and protected conditions','The Pharma Innovation Journal','11(3), 782–793','',''],
+    [2022,'Lone, S., Hussain, K.','Gene action studies in cherry tomato for quality traits in open and protected environment','SKUAST Journal of Research','24(3), 352–357','https://www.doi.org/10.5958/2349-297X.2022.00041.1',''],
+    [2022,'Lone, S., Narayan, S., Hussain, K., Khan, F.A., & Masoodi, K.Z.','DNA methodology: Tools, methods, and applications of rDNA technology in vegetable crops – A review','Biotech Today','12(2), 13–24','https://doi.org/10.5958/2322-0996.2022.00014.X',''],
+    [2021,'Lone, S., Hussain, K., Narayan, S., Ahmad, N., Rashid, M., Hussain, S.M., Kumar, H., Zahid, Z.','Determination of pollen viability in some minicore accessions of cherry tomato (Solanum spp.)','Journal of Pharmacognosy and Phytochemistry','10(1), 2087–2090','https://www.phytojournal.com/archives/view-pdf/13660/10-1-248',''],
+    [2021,'Lone, S., Hussain, K., Rashid, M., Hussain, S.M., Ahmad, N., Ashraf, M.T.','Comparative performance of various cherry tomato (Solanum spp.) accessions and their crosses for various quantitative traits under open field and polyhouse conditions','International Journal of Chemical Studies','9(1), 251–260','https://doi.org/10.22271/chemi.2021.v9.i1aj.11611',''],
+    [2021,'Lone, S., Hussain, K., Masoodi, K.Z., Narayan, S., Hussain, S.M., Rashid, M., Kumar, H.','Distinctness, uniformity and stability testing of various cherry tomato accessions','Journal of Pharmacognosy and Phytochemistry','10(1), 2776–2788','https://www.phytojournal.com/archives/view-pdf/13780/10-1-326',''],
+    [2021,'Lone, S., Hussain, K., Malik, A., Masoodi, K.Z., Narayan, S., Dar, Z.A., Ali, G., Hussain, S.M., Rashid, M.','Heterosis studies in cherry tomato for various quality traits in open and protected environment','The Pharma Innovation Journal','10(11), 1072–1077','',''],
+    [2021,'Lone, S., Hussain, K., Malik, A., Masoodi, K.Z., Dar, Z.A., Nazir, N., Rashid, M., Hussain, S.M.','Gene action studies in cherry tomato for yield and yield-attributing traits in open and protected environment','International Journal of Agricultural and Applied Sciences','2(2), 34–39','https://doi.org/10.52804/ijaas2021.226',''],
+    [2021,'Lone, S., Hussain, K., Malik, A., Masoodi, K.Z., Dar, Z.A., Nazir, N., Zahed, Z., Ali, G.','Genetic variability studies in cherry tomato for quality traits in protected conditions','Annals of Horticulture','14(1), 68–71','https://doi.org/10.5958/0976-4623.2021.00013.X',''],
+    [2021,'Hussain, K., Lone, S., Malik, A., Masoodi, K.Z., Dar, Z.A., Nazir, N., Ali, G., Farwah, S.','Genetic variability studies in cherry tomato for growth, yield, and quality traits in open field conditions','International Journal of Agricultural and Applied Sciences','2(2), 60–64','https://doi.org/10.52804/ijaas2021.229',''],
+    [2021,'Lone, S., Hussain, K., Narayan, S., Hussain, S.M., Rashid, M., Mushtaq, I., Khursheed, A., Farwah, S.','Comparative performance of various cherry tomato accessions and their crosses for various quality traits under open-field and polyhouse conditions','International Journal of Current Microbiology and Applied Sciences','Special Issue-11, 2723–2735','',''],
+    [2020,'Lone, S.M., Hussain, K., Malik, A., Magray, M., Hussain, S.M., Rashid, M., & Farwah, S.','Plant propagation through tissue culture – A biotechnological intervention','International Journal of Current Microbiology and Applied Sciences','9(7), 2176–2190','https://doi.org/10.20546/ijcmas.2020.907.254',''],
+    [2019,'Hussain, S.M., Hussain, K., Malik, A.A., Husaini, A., Mir, S.A., Bhat, K.M., Rashid, M., Farwah, S., Rizvi, S., Maqbool, S.','Standardization of sterilization protocol of explants for micropropagation in tomato (Solanum lycopersicum) male-sterile line Shalimar FMS-1','SKUAST Journal of Research','21(1)','','']
+  ];
+  const B = [
+    [2024,'Hussain, K., Lone, S.M., Masoodi, K.Z., & Balkhi, S.M.','Techniques for biochemical analysis','Academic Press / Elsevier','234 pp.','https://doi.org/10.1016/B978-0-443-15914-5.00029-6'],
+    [2022,'Lone, S., & Hussain, K.','Cherry tomato: The plant with a secret','LAP Lambert Academic Publishing','408 pp.',''],
+    [2021,'Malik, A.A., Hussain, K., Narayan, S., Kumar, H., Mufti, S., Mushtaq, F., Lone, S., & Malik, G.','Biochemical & molecular analysis of vegetable crops: A practical lab manual','SKUAST-K Press','235 pp.','https://doi.org/10.13140/RG.2.2.18798.83525'],
+    [2021,'Malik, A.A., Hussain, K., Narayan, S., Kumar, H., Kumar, A., Nazir, G., Masoodi, U., Lone, S., & Malik, G.','Breeding techniques in vegetable crops: A practical lab manual','SKUAST-K Press','207 pp.','https://doi.org/10.13140/RG.2.2.20476.55683'],
+    [2020,'Masoodi, K.Z., Lone, S.M., & Rasool, R.S.','Advanced methods in molecular biology and biotechnology: A practical lab manual','Academic Press / Elsevier','186 pp.','https://doi.org/10.1016/B978-0-12-824449-4.09988-6'],
+    [2020,'Hussain, K., Lone, S.M., Ahmad, N., Malik, A.A., Narayan, S., Masoodi, K.Z., & Hussain, S.M.','Tissue culture techniques in vegetable crops: A practical lab manual','SKUAST-K Press','150 pp.',''],
+    [2020,'Hussain, K., Ahmad, N., Lone, S.M., Malik, A.A., Narayan, S., Nazir, G., & Masoodi, K.Z.','Potato tissue culture: A practical lab manual','SKUAST-K Press','150 pp.','']
+  ];
+  const C = [
+    [2026,'Lone, S., Hussain, K., Masoodi, K., Al-Tawaha, A.R.M., Alatrash, H., Thangadurai, D., Sangeetha, J., Kozuharova, E., & Rajput, V.D.','Role of plant-microbe interaction in drought stress mitigation','In Microbial fertilizer technology for sustainable crop production · Apple Academic Press','pp. 1–30','https://doi.org/10.1201/9781003594826'],
+    [2025,'Lone, S., Astha, Narayan, S., Hussain, K., & Kumar, A.','Natural farming in vegetable crops','In Natural farming: An approach for sustainable agriculture · Cambridge Scholars Publishing','pp. 120–131',''],
+    [2022,'Lone, S., Hussain, K., & Al-Tawaha, A.R.','Microbial degradation, bioremediation and biotransformation','In Environmental microbiology: Advanced research and multidisciplinary applications · Bentham Science','pp. 137–149','https://doi.org/10.2174/9781681089584122010009'],
+    [2022,'Hussain, K., Lone, S., Mushtaq, F., Malik, A., Narayan, S., Rashid, M., & Nazir, G.','Abiotic stresses and their management in vegetable crop production','In Advances in plant defense mechanisms (J. N. Kimatu, Ed.) · IntechOpen','pp. 4–33','https://doi.org/10.5772/intechopen.105453'],
+    [2022,'Imran, Amanullah, Al Tawaha, A.R., et al., Lone, S., & Hussain, K.','Use of biochar in agriculture: An inspiring way in existing scenario','In Organic farming for sustainable development · Apple Academic Press','pp. 239–258','https://doi.org/10.1201/9781003284055'],
+    [2022,'Khalid, S., Amanullah, Al Tawaha, A.R., et al., Lone, S., Hussain, K., et al.','The role of organic mulching and tillage in organic farming','In Organic farming for sustainable development · Apple Academic Press','pp. 259–276','https://doi.org/10.1201/9781003284055'],
+    [2022,'Tawaha, A.R.M., Farrokhi, Z., Yoga, N., et al., Lone, S., & Hussain, K.','Weed management in organic cropping systems','In Organic farming for sustainable development · Apple Academic Press','pp. 277–300','https://doi.org/10.1201/9781003284055'],
+    [2022,'Khalid, S., Amanullah, Nadia, et al., Lone, S., Hussain, K., Saranraj, P., & Karnwal, A.','Organic production technology of rice','In Organic farming for sustainable development · Apple Academic Press','pp. 303–320','https://doi.org/10.1201/9781003284055'],
+    [2022,'Alatrash, H., Tawaha, A.R.M., Al-Tawaha, A.R., et al., Lone, S., Hussain, K., et al.','Impact of microbial diversity on the environment','In Environmental microbiology: Advanced research and multidisciplinary applications · Bentham Science','pp. 22–31','https://doi.org/10.2174/97816810895841220101'],
+    [2022,'Khanum, S., Tawaha, A.R.M., Al-Tawaha, A.R., et al., Lone, S., Hussain, K., et al.','Microbial communication: A significant approach to understanding microbial activities and interactions','In Environmental microbiology: Advanced research and multidisciplinary applications · Bentham Science','pp. 67–72','https://doi.org/10.2174/97816810895841220101']
+  ];
+  const PG = [
+    ['Leaf-Inspired Bioelectronic Sensor Device','Application No. 506853-001','29 Oct 2026','A bioelectronic sensor for real-time biological signal transduction and environmental monitoring, with a leaf-inspired architecture for optimized electrochemical sensing.'],
+    ['Bi-Directional Health Diagnostic Strip','Application No. 501470-001','22 Oct 2026','A dual-sided strip that detects and analyses two health parameters from a biological sample at once.'],
+    ['Circular Multi-Sector Health Diagnostic Kit','Patent No. 501471-001','29 Sep 2026','A circular strip for simultaneous detection of multiple health parameters from biological samples.'],
+    ['AI-Guided Smart Health Diagnostic Device','Patent No. 507363-001','17 Sep 2026','A portable AI-assisted device for rapid, real-time health assessment using integrated biosensing.'],
+    ['Oral Mucoadhesive Patch for Oral Submucous Fibrosis','Patent No. 498635-001','10 Sep 2026','A multi-layer, dimple-textured patch shaped for the mouth, for better adhesion and controlled local delivery in OSMF.'],
+    ['Portable Bioreactor with Aeration System','Patent No. 454729-001','19 Aug 2026','A compact bioreactor for controlled cultivation of microbial or plant cells.'],
+    ['Ergonomic Soil Compaction Monitoring Device','Patent No. 482474-001','11 Mar 2026','A handheld unit that maps soil compaction in real time on a heat-map display.'],
+    ['Sensor-Embedded PPE System','Patent No. 482476-001','25 Feb 2026','A smart helmet-vest set with LED indicators, display and GPS for worker safety in agriculture.'],
+    ['BioBand-Strip: Field-Deployable DNA Visualization Kit','Patent No. 459307-001','21 Aug 2025','On-site DNA visualization for rapid genetic testing in the field.'],
+    ['Handheld Precision Seed Dispenser','Patent No. 439252-001','6 Feb 2025','A portable device for accurate, efficient seed planting.'],
+    ['Natural Herbal Capsule for Diabetes Care','Patent No. 551144','26 Sep 2024','A herbal formulation of carrot, fenugreek and bitter gourd for natural diabetes management.']
+  ];
+  const PF = [
+    ['Aquatic Flora-Based Tissue Culture Medium for Potato Sprouts','Application No. 202411000903','The first organic tissue-culture medium for sustainable potato propagation.'],
+    ['Circular Multi-Sector Diagnostic Kit with Wireless Connectivity','Application No. 502679-001','A multi-sector platform analysing several biomarkers from one sample, with wireless connectivity.'],
+    ['Illuminated Culture Plate with Patterned LED Base','Application No. 506854-001','Patterned LEDs beneath transparent wells for built-in sample illumination.'],
+    ['Smart Medicinal Alarm Box','Application No. 515316-001','An elderly-friendly medicine organiser for people with dementia, memory loss or complex medication schedules.']
+  ];
+  const PR = [
+    ['Coon’s Tail Media','India’s first aquatic flora-based tissue culture medium for potato sprouts.','#6fdc8c'],
+    ['DiabetIxPro','Herbal anti-diabetic capsule with a triple plant synergy: carrot, fenugreek and bitter gourd.','#ff8a3d'],
+    ['CardioCradle','Blood pressure support herbal tea infused with pomegranate essence.','#ff6b7a'],
+    ['Mind Mist','Anxiety relief herbal tea blending lavender and fennel.','#c99ae0'],
+    ['Balance Brew','Anti-diabetic herbal tea with carrot essence.','#ffb27a'],
+    ['Femicare','PCOS relief herbal tea with fenugreek and cinnamon.','#ff9ecb']
+  ];
+  const G = [
+    ['Organic & disease-free seed potato production through tissue culture in Kashmir','BIG-BIRAC, DBT · 2023',50,'₹50 lakh (~$60,000)'],
+    ['Waste to Tech: Startup Gateway for Garbage Free Cities','MoHUA · 2025',20,'₹20 lakh (~$24,000)'],
+    ['DiabetIxPro herbal anti-diabetic capsule','RKVY-RAFTAAR, ABI, SKUAST-J (UDGAM) · 2025',5,'₹5 lakh (~$6,000)'],
+    ['Aquatic flora-based tissue culture medium for potato (prototype)','RKVY-RAFTAAR, MANAGE Hyderabad · 2022',5,'₹5 lakh (~$6,000)'],
+    ['DiabetIxPro herbal anti-diabetic capsule','NIDHI, DST · 2024',4,'₹4 lakh (~$4,800)'],
+    ['Novel potato tissue culture media (prototype)','AgHub, NABARD · 2024',3,'₹3 lakh (~$3,600)'],
+    ['DiabetIxPro herbal tea products for chronic conditions','ITBI-NIDHI, DST · 2024',1,'₹1 lakh (~$1,200)'],
+    ['Novel potato tissue culture media (prototype)','JKSTIC, DST · 2023',1,'₹1 lakh (~$1,200)']
+  ];
+  const FEL = [['2026','LOTUS ASPIRE Fellowship','JST, Japan · FY 2026'],['2025','Institute Post-Doctoral Fellowship (IPDF)','IIT Guwahati'],['2023','Jawaharlal Nehru Fellowship for Doctoral Studies',''],['M.Sc.','Merit Scholarship','SKUAST-Kashmir'],['B.Sc.','Merit Scholarship','SKUAST-Kashmir']];
+  const AW = [
+    ['2025','Certificate of Merit, OGPA 8.983 in M.Sc. Horticulture','6th Convocation, SKUAST-Kashmir'],
+    ['2025','Appreciation for converting innovations into products and startups','6th Convocation, SKUAST-Kashmir'],
+    ['2025','Excellence in Scientific Discovery for Societal Benefit (patents and copyrights), two certificates','6th Convocation, SKUAST-Kashmir'],
+    ['2024','Achiever of the Year: high-impact publications','Vice Chancellor, SKUAST-Kashmir'],
+    ['2024','Achiever of the Year: securing patents','Vice Chancellor, SKUAST-Kashmir'],
+    ['2024','Third Prize, National Agriculture Summit-2024','SKUAST-Jammu with ICAR and IFFCO'],
+    ['2024','Certificate of Excellence: perseverance and role model for the community','Agri Industries Vikaas Chamber'],
+    ['2024','Memento of Appreciation for societal service','Transform J&K Youth Equality Symposium'],
+    ['2023','Achiever of the Year: innovation grants','Vice Chancellor, SKUAST-Kashmir'],
+    ['2023','Best Presentation of Innovative Ideas, AGGNITE 3.0','ICAR-NAARM Hyderabad'],
+    ['2023','Invited to the 3rd G20 Tourism Working Group Meeting with young innovators','Mayor of Srinagar'],
+    ['2023','Appreciation for entrepreneurial vision','Kashmir Angel Network, JKEDI'],
+    ['2023','Innovate for LiFE Challenge 2023 (5th edition)','MAGIC, CMIA'],
+    ['2022','Achiever of the Year: RKVY-RAFTAAR grant and 1st prize at National Innovation Workshop','Vice Chancellor, SKUAST-Kashmir'],
+    ['2022','First Position, Innovation Business Competition','GCET Jammu, IIT Kharagpur & World Consortium of Universities'],
+    ['2022','Excellence in Research Award, FAAMPNFS-2022','ICAR-ATARI Kanpur and partners'],
+    ['2022','Appreciation for excellent research and academic performance','Division of Vegetable Science, SKUAST-Kashmir'],
+    ['2022','Appreciation for organizing the Teachers’ Day event','Division of Vegetable Science, SKUAST-Kashmir'],
+    ['2021','Best Master Thesis Award, GIAFAS-2021','Shri Guru Ram Rai University, Dehradun'],
+    ['2021','Young Achievers Award, “Celebrating Women”','Kashmir Youth Web'],
+    ['2021','First Prize, Innovative Idea Presentation (National Science Day)','Maharaja Ranjit Singh College, Indore'],
+    ['2021','First position, Science and Technology Competition (National Science Day)','Vice Chancellor, SKUAST-Kashmir'],
+    ['2021','Appreciation for assistance in STRY trainings','Division of Vegetable Science, SKUAST-Kashmir']
+  ];
+  const OR = [
+    ['Heterosis studies in cherry tomato for various quality traits in open and protected environments','Recent Advances in Agriculture, Engineering and Biotechnology for Food Security, BHU, Varanasi','Sep 2021',1],
+    ['Role of hi-tech seed production systems and ARCs in quality planting material production of potato','FAAMPNFS-2022, Hindustani Academy, UP','Apr 2022',0],
+    ['Heterosis studies in cherry tomato for various yield and yield-attributing traits in open and protected environments','GIAFAS, Shri Guru Ram Rai University, Dehradun','Oct 2021',0]
+  ];
+  const PO = [
+    ['Targeting fibrosis at its roots: A polyherbal mucoadhesive strategy against oral submucous fibrosis','IBSHE-2026, Vel Tech, Chennai, with BRSI','Oct 2026'],
+    ['From plant bioactives to oral patch: A computational and biological roadmap for multi-target intervention in OSMF','IBSD 2026, NIT Puducherry, Karaikal','Oct 2026'],
+    ['CARRODIET: An organic goodbye to diabetes','IESD-2022, Central University of Kashmir with SKUAST-Kashmir','Dec 2022'],
+    ['Plant propagation through tissue culture: A biotechnological intervention','10th National Seminar “Agriculture and More: Beyond 4.0”','May 2022']
+  ];
+  const CF = [
+    ['Innovations in Biotechnology for Sustainable Developments (IBSD 2026)','NIT Puducherry, Karaikal','Oct 2026'],
+    ['Integrating Biotechnology & Bioengineering for Sustainable Health and Environment (IBSHE-2026)','Vel Tech, Chennai, with BRSI','Oct 2026'],
+    ['Future of Agriculture and Agriculture for Future: Indian Perspective','SKUAST-Kashmir','Sep 2023'],
+    ['Innovations and Entrepreneurship for Sustainable Development','Central University of Kashmir & SKUAST-Kashmir','Dec 2022'],
+    ['Futuristic Agricultural Advancement and Marketing Policy for Nutritional Food Security (FAAMPNFS-2022)','Prayagraj','Apr 2022'],
+    ['Vegetable Research and Innovations for Nutrition, Entrepreneurship and Environment (ICVEG-21)','International conference','Dec 2021'],
+    ['2nd International Congress on Agrobiodiversity','Virtual','Nov 2021'],
+    ['Saffron and Seed Spices: Innovative Technologies for Sustainable Development','SKUAST-Kashmir','Nov 2021'],
+    ['Global Initiatives in Agricultural, Forestry and Applied Sciences (GIAFAS)','Shri Guru Ram Rai University, Dehradun','Oct 2021'],
+    ['Recent Advances in Agriculture, Engineering and Biotechnology for Food Security','BHU, Varanasi','Sep 2021'],
+    ['Technological Options and Market Intelligence for Enhancing Profitability in Horticulture','SKUAST-Kashmir','Mar 2021'],
+    ['Global Approaches in Natural Resource Management for Climate Smart Agriculture (GNRSA-2020)','Shobhit Deemed University, Meerut','Feb 2021']
+  ];
+  const TR = [
+    ['India-Japan International Symposium on Natural Resources and Biotechnology Innovations','Sakura Science Program (JST), AIST-INDIA DAILAB and IIT Guwahati','Oct 2026'],
+    ['CME: Advances in Cancer Research, Prevention, Early Detection and Precision Oncology in NE India','Cancer Research Foundation North-East India, Guwahati','Jul 2026'],
+    ['CME-cum-Workshop: DNA Biology, Molecular Diagnostics and Advances in Immunology','Department of Biochemistry, AIIMS Guwahati','Apr 2026'],
+    ['Japan-NER Academia-Industry Technology Cooperation Symposium','IIT Guwahati and Gifu University','Mar 2026'],
+    ['National Agri-Innovation Contest','Baba Farid School of Entrepreneurship','Nov 2023'],
+    ['YOUTH-20 Consultation Exhibition (India’s G-20 Presidency)','University of Kashmir','May 2023'],
+    ['Two-month Agripreneurship Orientation Programme (UDGAM)','RKVY-RAFTAAR, ABI, SKUAST-Jammu','May–Jul 2023'],
+    ['KASHMIR-EXPO: Startups for Livelihood','DST, Government of India, SKICC Srinagar','Nov 2022'],
+    ['Two-month Agripreneurship Orientation Programme','RKVY-RAFTAAR, MANAGE Hyderabad','Dec 2021 – Feb 2022'],
+    ['Quality Seed Production with Resistance Breeding for Organic Agriculture (7 days)','SKUAST-Kashmir, STRY scheme','Oct 2021'],
+    ['Skill Development in Commercialized Vegetable Production (7 days)','SKUAST-Kashmir, STRY scheme','Sep 2021'],
+    ['Advanced Techniques in Quality Planting Material Production in Vegetable Crops (7 days)','SKUAST-Kashmir, STRY scheme','Sep 2021'],
+    ['Awareness and Technology Transfer for Bee Keeping in J&K (2 days)','National Bee Board (MIDH), SKUAST-Kashmir','Sep 2018']
+  ];
+
+  /* ---------- render ---------- */
+  $('#latest').innerHTML = LATEST.map(l => `<li><time>${l[0]}</time><div><span class="tag ${l[2]}">${l[1]}</span><b>${l[3]}</b><span>${l[4]}</span></div></li>`).join('');
+
+  const P = [].concat(A.map(r => ({t:'a',y:r[0],au:r[1],ti:r[2],v:r[3],x:r[4],u:r[5],f:r[6]})), B.map(r => ({t:'b',y:r[0],au:r[1],ti:r[2],v:r[3],x:r[4],u:r[5]})), C.map(r => ({t:'c',y:r[0],au:r[1],ti:r[2],v:r[3],x:r[4],u:r[5]})));
+  const cnt = {a:0,b:0,c:0}; P.forEach(p => p.id = ({a:'A',b:'B',c:'C'})[p.t] + (++cnt[p.t]));
+  $('#n-all').textContent = P.length; $('#n-a').textContent = cnt.a; $('#n-b').textContent = cnt.b; $('#n-c').textContent = cnt.c;
+  const K = {a:'Article',b:'Book',c:'Chapter'};
+  const hi = s => s.replace(/(Lone, S\.(?: ?M\.)?|Maqbool, S\.)/g, '<mark>$1</mark>');
+  let f = 'all';
+  const list = $('#pubs'), q = $('#q');
+  const render = () => {
+    const s = q.value.trim().toLowerCase();
+    const r = P.filter(p => (f === 'all' || p.t === f) && (!s || (p.ti + p.v + p.au + p.x).toLowerCase().includes(s)));
+    list.innerHTML = r.length ? r.map(p => `<li class="pub"><div class="yr">${p.y}<span class="kind">${K[p.t]}</span></div><div><h3><span class="pid ${p.t}">${p.id}</span>${p.ti}</h3><p class="au">${hi(p.au)}</p><p class="ve"><em>${p.v}</em>, ${p.x}${p.f ? `<span class="if">IF ${p.f}</span>` : ''}</p>${p.u ? `<p class="ve"><a href="${p.u}">${p.u.replace(/^https?:\/\/(www\.)?/, '')}</a></p>` : ''}</div></li>`).join('') : '<li class="empty">No publications match that search.</li>';
+  };
+  $$('.tab').forEach(b => b.addEventListener('click', () => { f = b.dataset.f; $$('.tab').forEach(x => x.setAttribute('aria-pressed', x === b)); render(); if (window.__stagger) window.__stagger(list.children); }));
+  q.addEventListener('input', render);
+  render();
+
+  const seal = c => `<svg class="seal" viewBox="0 0 46 46" aria-hidden="true"><g fill="${c}">${Array.from({length: 12}, (_, i) => `<circle cx="${23 + 19 * Math.cos(i * Math.PI / 6)}" cy="${23 + 19 * Math.sin(i * Math.PI / 6)}" r="4"/>`).join('')}</g><circle cx="23" cy="23" r="17" fill="${c}"/><path d="M15 23l5 5 11-11" stroke="#17121c" stroke-width="3.2" fill="none" stroke-linecap="round"/></svg>`;
+  $('#pg').innerHTML = PG.map(p => `<div class="pat">${seal('#6fdc8c')}<span class="tag">Granted</span><h3>${p[0]}</h3><p>${p[3]}</p><div class="meta">${p[1]} · ${p[2]}</div></div>`).join('');
+  $('#pf').innerHTML = PF.map(p => `<div class="pat f">${seal('#ff8a3d')}<span class="tag o">Filed</span><h3>${p[0]}</h3><p>${p[2]}</p><div class="meta">${p[1]}</div></div>`).join('');
+  $('#prods').innerHTML = PR.map(p => `<div class="prod"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 22h36v24a14 14 0 01-14 14h-8a14 14 0 01-14-14z" fill="${p[2]}"/><path d="M50 28h4a6 6 0 010 12h-4" fill="none" stroke="${p[2]}" stroke-width="4"/><path d="M24 6c-4 5 4 7 0 12M34 4c-4 5 4 7 0 12M44 8c-3 4 3 6 0 10" stroke="#f7f1ea" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".7"/><path d="M22 34c6-6 14-6 20 0" stroke="#17121c" stroke-width="3" fill="none" opacity=".45"/></svg><div><h3>${p[0]}</h3><p>${p[1]}</p></div></div>`).join('');
+  $('#bars').innerHTML = G.map(g => `<div class="bar"><div class="lb">${g[0]}<span>${g[1]}</span></div><div class="amt">${g[3]}</div><div class="tr"><i style="width:${Math.max(4, g[2] / 50 * 100)}%"></i></div></div>`).join('');
+  $('#fel').innerHTML = FEL.map(a => `<li><time>${a[0]}</time><div><b>${a[1]}</b>${a[2] ? `<span>${a[2]}</span>` : ''}</div></li>`).join('');
+  $('#awl').innerHTML = AW.map(a => `<li><time>${a[0]}</time><div><b>${a[1]}</b><span>${a[2]}</span></div></li>`).join('');
+  $('#orals').innerHTML = OR.map(t => `<div class="tk or"><b>${t[0]}</b><span>${t[1]}</span><time>${t[2]}</time>${t[3] ? '<span class="award">Best Oral Presentation Award</span>' : ''}</div>`).join('');
+  $('#posters').innerHTML = PO.map(t => `<div class="tk gr"><b>${t[0]}</b><span>${t[1]}</span><time>${t[2]}</time></div>`).join('');
+  $('#confs').innerHTML = CF.map(t => `<div class="tk"><b>${t[0]}</b><span>${t[1]}</span><time>${t[2]}</time></div>`).join('');
+  $('#trains').innerHTML = TR.map(t => `<div class="tk"><b>${t[0]}</b><span>${t[1]}</span><time>${t[2]}</time></div>`).join('');
+
+  /* wells and gel */
+  { let w = ''; for (let r = 0; r < 4; r++) for (let c = 0; c < 6; c++) { const v = (c / 5); const col = c < 2 ? '#ff8a3d' : c < 4 ? '#ffb27a' : '#6fdc8c'; w += `<circle class="well" style="animation-delay:${(r * 6 + c) * .12}s" cx="${22 + c * 25}" cy="${22 + r * 25}" r="9" fill="${col}" opacity="${(1 - v * .7).toFixed(2)}"/>`; } $('#wells').innerHTML = w; }
+  { let g = ''; const lanes = 6, pos = [[30,62,100],[30,80,118],[46,62,130],[30,96],[46,80,118],[62,100,130]]; for (let l = 0; l < lanes; l++) { const x = 14 + l * 26; g += `<rect x="${x}" y="8" width="18" height="6" rx="1" fill="#3f8f5b"/>`; pos[l].forEach((y, k) => { g += `<rect class="band" style="animation-delay:${(l * .25 + k * .15).toFixed(2)}s" x="${x}" y="${y}" width="18" height="5" rx="2" fill="${l === 0 ? '#f7f1ea' : '#a9efbd'}"/>`; }); } $('#gel').innerHTML = g; }
+
+  /* ---------- pages ---------- */
+  const V = ['home','about','research','publications','innovation','grants','journey','honours','talks','service','contact'];
+  const N = {home:'About',about:'Research',research:'Publications',publications:'Patents & Products',innovation:'Grants',grants:'Journey',journey:'Honours',honours:'Talks',talks:'Service',service:'Contact',contact:'Home'};
+  ['publications','innovation','grants','journey','honours','talks','service'].forEach(id => {
+    const sec = document.getElementById(id), h2 = sec.querySelector('h2'), t = h2.textContent;
+    h2.remove(); sec.classList.add('haspage');
+    const ph = document.createElement('div'); ph.className = 'pagehead';
+    ph.innerHTML = `<div class="wrap"><p class="crumb"><a href="#home">Dr. Sameena Maqbool Lone</a> / ${t}</p><h1>${t}</h1></div>`;
+    sec.prepend(ph);
+  });
+  V.forEach((v, i) => {
+    const el = document.getElementById(v), nx = V[(i + 1) % V.length];
+    const d = document.createElement('div'); d.className = 'nextv wrap';
+    const a = document.createElement('a'); a.href = '#' + nx; a.textContent = 'Next: ' + N[v] + ' →';
+    d.appendChild(a); el.appendChild(d);
+  });
+
+  const SEL = '.pagehead .crumb, .pagehead h1, .top > div > *, .ptt, .helix, .hkey, .ab > div, .say, .route li, .tiles .card, .chips li, .latest li, .subh, .rs > .wrap > h2, .big, .flow div, .pil, .ptools, .pub, .stats .st, .pat, .prod, .cps li, .gtot > div, .bar, .line li, .ed, .hc, .aw li, .tk, .box, .cw > div > *, .ci';
+  const stagger = els => { let i = 0; [...els].forEach(el => { el.classList.remove('rise'); void el.offsetWidth; el.style.animationDelay = Math.min(i++ * 45, 900) + 'ms'; el.classList.add('rise'); }); clearTimeout(window.__rt); window.__rt = setTimeout(() => $$('.rise').forEach(el => el.classList.remove('rise')), 2000); };
+  window.__stagger = stagger;
+  const anim = v => { if (RM) return; const sec = document.getElementById(v); if (!sec) return; $$('.entering').forEach(x => x.classList.remove('entering')); void sec.offsetWidth; sec.classList.add('entering'); clearTimeout(window.__et); window.__et = setTimeout(() => sec.classList.remove('entering'), 2300); stagger(sec.querySelectorAll(SEL)); };
+
+  const wp = $('#wipe');
+  const show = first => {
+    const h = location.hash.slice(1), v = V.includes(h) ? h : 'home';
+    V.forEach(x => document.getElementById(x).classList.toggle('on', x === v));
+    $$('nav a').forEach(a => { if (a.getAttribute('href') === '#' + v) { a.setAttribute('aria-current', 'page'); if (a.closest('ul')) a.scrollIntoView({block: 'nearest', inline: 'center'}); } else a.removeAttribute('aria-current'); });
+    window.scrollTo({top: 0, behavior: 'instant'});
+    if (!first && !RM) { wp.classList.remove('go'); void wp.offsetWidth; wp.classList.add('go'); }
+    anim(v);
+  };
+  window.addEventListener('hashchange', () => show(false));
+  show(true);
+
+  /* copy */
+  $$('[data-copy]').forEach(b => b.addEventListener('click', async () => { const t = b.textContent; try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Copied'; } catch (e) { b.textContent = 'Select it above'; } setTimeout(() => { b.textContent = t; }, 1800); }));
+
+  /* progress */
+  const pg = $('#prog');
+  const onS = () => { const d = document.documentElement, m = d.scrollHeight - d.clientHeight; pg.style.width = (m > 0 ? d.scrollTop / m * 100 : 0) + '%'; };
+  window.addEventListener('scroll', onS, {passive: true}); window.addEventListener('hashchange', () => setTimeout(onS, 50));
+
+  /* rotating line */
+  const ph = ['Cancer biology','Molecular biology and gene expression','Plant biotechnology and molecular breeding','Nutraceutical and bioactive discovery','Molecular diagnostics and biosensors'];
+  const rot = $('#rot');
+  if (!RM) { let k = 0, n = ph[0].length, del = false; const tick = () => { const t = ph[k]; if (!del) { n++; if (n > t.length) { del = true; return setTimeout(tick, 2200); } } else { n--; if (n === 0) { del = false; k = (k + 1) % ph.length; } } rot.textContent = ph[k].slice(0, Math.max(n, 0)) || ' '; setTimeout(tick, del ? 26 : 55); }; setTimeout(tick, 2200); }
+
+  /* helix */
+  const hs = $('#helix'), hero = $('#home');
+  let ph0 = 0;
+  const helix = () => {
+    const W = hs.clientWidth, H = hs.clientHeight; if (!W || !H) return;
+    const n = Math.max(18, Math.round(W / 26)), mid = H / 2, A = H * .36, k = 2 * Math.PI / (W / 2.2);
+    let s1 = '', s2 = '', r = '', d1 = '', d2 = '';
+    for (let i = 0; i <= 120; i++) { const x = i / 120 * W, a = x * k + ph0; s1 += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + (mid + A * Math.sin(a)).toFixed(1); s2 += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + (mid - A * Math.sin(a)).toFixed(1); }
+    for (let i = 0; i <= n; i++) { const x = i / n * W, a = x * k + ph0, y1 = mid + A * Math.sin(a), y2 = mid - A * Math.sin(a), z = Math.cos(a), op = (.25 + .55 * Math.abs(z)).toFixed(2);
+      r += `<path d="M${x.toFixed(1)} ${y1.toFixed(1)}V${y2.toFixed(1)}" stroke="#f7f1ea" stroke-width="2" opacity="${op}"/>`;
+      d1 += `<circle cx="${x.toFixed(1)}" cy="${y1.toFixed(1)}" r="${(3 + 1.6 * z).toFixed(2)}" fill="#ff8a3d" opacity="${(.55 + .45 * z).toFixed(2)}"/>`;
+      d2 += `<circle cx="${x.toFixed(1)}" cy="${y2.toFixed(1)}" r="${(3 - 1.6 * z).toFixed(2)}" fill="#6fdc8c" opacity="${(.55 - .45 * z).toFixed(2)}"/>`; }
+    hs.innerHTML = r + `<path d="${s1}" stroke="#ff8a3d" stroke-width="3" fill="none" opacity=".9"/><path d="${s2}" stroke="#6fdc8c" stroke-width="3" fill="none" opacity=".9"/>` + d1 + d2;
+  };
+  const hro = new ResizeObserver(helix); hro.observe(hs);
+  if (!RM) { let last = 0; const loop = t => { if (hero.classList.contains('on') && t - last > 33) { ph0 += .03; helix(); last = t; } requestAnimationFrame(loop); }; requestAnimationFrame(loop); }
+
+  /* spores */
+  const cv = $('#spores');
+  if (cv.getContext && !RM) {
+    const cx = cv.getContext('2d'); let W = 0, H = 0, S = [];
+    const size = () => { const dpr = Math.min(window.devicePixelRatio || 1, 2); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0); const n = Math.round(Math.min(60, W * H / 18000)); S = Array.from({length: n}, () => ({x: Math.random() * W, y: Math.random() * H, r: Math.random() * 2 + .6, v: Math.random() * .3 + .1, a: Math.random() * 7, c: Math.random() < .5 ? '255,138,61' : '111,220,140'})); };
+    const so = new ResizeObserver(size); so.observe(cv);
+    const loop = () => { if (hero.classList.contains('on') && W) { cx.clearRect(0, 0, W, H); S.forEach(p => { p.y -= p.v; p.a += .02; p.x += Math.sin(p.a) * .3; if (p.y < -10) { p.y = H + 10; p.x = Math.random() * W; } const al = .2 + .35 * (1 + Math.sin(p.a * 1.4)) / 2; cx.beginPath(); cx.arc(p.x, p.y, p.r * 3, 0, 7); cx.fillStyle = `rgba(${p.c},${(al * .14).toFixed(3)})`; cx.fill(); cx.beginPath(); cx.arc(p.x, p.y, p.r, 0, 7); cx.fillStyle = `rgba(${p.c},${al.toFixed(3)})`; cx.fill(); }); } requestAnimationFrame(loop); };
+    requestAnimationFrame(loop);
+  }
+
+  /* spotlight + tilt */
+  const fine = window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (fine && !RM) {
+    const sp = $('#spot');
+    window.addEventListener('pointermove', e => { sp.style.transform = `translate(${e.clientX}px,${e.clientY}px)`; sp.style.opacity = 1; }, {passive: true});
+    $$('.card,.pil,.pat,.prod,.hc,.ed,.box,.ci').forEach(el => {
+      el.addEventListener('pointermove', e => { const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; el.style.transform = `perspective(900px) rotateX(${(-y * 5).toFixed(2)}deg) rotateY(${(x * 6).toFixed(2)}deg) translateY(-3px)`; });
+      el.addEventListener('pointerleave', () => { el.style.transform = ''; });
+    });
+  }
+
+  /* curve draw */
+  if (!RM) $$('.drawp').forEach(p => { const L = Math.ceil(p.getTotalLength ? p.getTotalLength() : 300); p.style.strokeDasharray = L; p.animate ? p.animate([{strokeDashoffset: L}, {strokeDashoffset: 0}, {strokeDashoffset: 0}], {duration: 3600, iterations: Infinity, easing: 'ease-in-out'}) : 0; });
+}
+</script>
+<style>
+.well{animation:pulse2 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse2{0%,100%{transform:scale(1)}50%{transform:scale(.8)}}
+.band{animation:none}
+#gel .band{animation:bandin 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:left}
+@keyframes bandin{0%{opacity:0;transform:scaleX(.2)}25%,85%{opacity:1;transform:none}100%{opacity:0}}
+.mol{animation:spin2 14s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin2{to{transform:rotate(360deg)}}
+.arr{animation:dash 1.2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-20}}
+.lineA,.lineB{animation:fadeL 2.4s ease-in-out infinite}.lineB{animation-delay:1.2s}
+@keyframes fadeL{0%,100%{opacity:.25}50%{opacity:1}}
+.ecg{stroke-dasharray:120;animation:ecg 2.2s linear infinite}
+@keyframes ecg{from{stroke-dashoffset:120}to{stroke-dashoffset:-120}}
+.bars2 rect{transform-box:fill-box;transform-origin:bottom;animation:grow 3.4s ease-in-out infinite}
+.bars2 rect:nth-child(2){animation-delay:.3s}.bars2 rect:nth-child(3){animation-delay:.6s}.bars2 rect:nth-child(4){animation-delay:.9s}
+@keyframes grow{0%,100%{transform:scaleY(.35)}45%,80%{transform:scaleY(1)}}
+@media(prefers-reduced-motion:reduce){.well,#gel .band,.mol,.arr,.lineA,.lineB,.ecg,.bars2 rect{animation:none}}
+</style>
+</body>
+</html>
