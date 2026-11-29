@@ -286,7 +286,7 @@ nav ul a[href="#contact"][aria-current=page]{background:linear-gradient(135deg,#
 .ci{display:flex;flex-direction:column;gap:4px;padding:22px;border-radius:16px;background:#17121c;border:1.5px solid #4a3a5a;text-decoration:none;color:#fff;transition:transform .25s,border-color .25s,box-shadow .25s}
 .ci:first-child,.ci:nth-child(2){grid-column:1/-1}
 .ci svg{width:34px;height:34px;color:#ff8a3d;border-radius:50%;animation:halo 3s ease-out infinite}
-.ci:nth-child(2) svg{color:#6fdc8c;animation-delay:1s}.ci:nth-child(3) svg{color:#c99ae0;animation-delay:2s}
+.ci:nth-child(2) svg,.ci:nth-child(5) svg{color:#6fdc8c;animation-delay:1s}.ci:nth-child(3) svg,.ci:nth-child(6) svg{color:#c99ae0;animation-delay:2s}
 .ci small{margin-top:14px;color:#b8aec2;font-size:14px}
 .ci strong{font-weight:600;font-size:17px;overflow-wrap:anywhere}
 .ci .mini{margin-top:10px;align-self:flex-start;min-height:36px;padding:0 12px;border-radius:8px;border:1px solid #ff8a3d;background:transparent;color:#ffb27a;font:600 14px Inter,sans-serif;cursor:pointer}
@@ -327,6 +327,125 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 @media(hover:none){.spot{display:none}}
 @media(max-width:560px){.pk{display:none}.flow{border-top:0}.flow div{padding-left:26px}.flow div::before{top:22px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#spores,.spot{display:none}}
+.mails{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:24px}
+.mails .cmail{margin-top:0}
+.cmail.c2{color:#a9efbd;border-bottom-color:rgba(169,239,189,.4)}
+.ci .both{display:block;margin-top:2px}
+.ci.em{position:relative}
+.ci .mlink{font-weight:600;font-size:17px;color:#fff;text-decoration:none;overflow-wrap:anywhere}
+.ci .mlink:hover{color:#ffb27a;text-decoration:underline}
+.cpy{position:absolute;top:16px;right:16px;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;border:1px solid #5a476b;background:#1e1724;color:#e6dcec;cursor:pointer;transition:border-color .2s,color .2s}
+.cpy svg{width:20px;height:20px;animation:none!important;color:inherit!important}
+.cpy:hover{border-color:#ff8a3d;color:#fff}
+.cpy.ok{border-color:#6fdc8c;color:#6fdc8c}
+.cleaf{width:84px;height:84px;display:block;margin-bottom:14px}
+.cleaf .orbit{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite}
+.topics{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:20px 0 0;padding:0}
+.topics li{padding:6px 12px;border-radius:999px;font-size:14px;font-weight:600;color:#fff;background:#241b2c;border:1px solid #5a476b}
+.topics li:nth-child(odd){border-color:#ff8a3d}
+.topics li:nth-child(even){border-color:#6fdc8c}
+
+/* figures */
+.viz2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;margin-bottom:20px}
+.vbox{padding:22px;border-radius:16px;background:#17121c;border:1.5px solid #3f3150;margin-bottom:20px}
+.viz2 .vbox{margin-bottom:0}
+.vbox h3{font:600 20px Fraunces,Georgia,serif;color:#fff;margin:0 0 14px}
+.colchart{display:flex;align-items:flex-end;gap:10px;height:190px;padding-top:22px}
+.col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
+.stk{width:100%;max-width:46px;display:flex;flex-direction:column;border-radius:8px 8px 3px 3px;overflow:hidden;min-height:4px}
+.stk i{display:block;width:100%}
+.stk .a{background:#ff8a3d}.stk .b{background:#6fdc8c}.stk .c{background:#c99ae0}.stk .g{background:linear-gradient(#ffcf5a,#ff8a3d)}
+.cv{font-weight:700;font-size:14px;color:#fff;margin-bottom:6px}
+.cy{font-size:13px;color:#c9bfd1;margin-top:8px;white-space:nowrap}
+.lg{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:14px;color:#e6dcec}
+.lg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px}
+.lg.col1{flex-direction:column;gap:8px}
+.lg.col1 span{display:flex;align-items:center}
+.lg.col1 b{margin-left:auto;padding-left:14px;color:#fff}
+.donutbox{display:flex;flex-direction:column}
+.dn{position:relative;width:170px;height:170px;margin:0 auto}
+.dn.sm{width:150px;height:150px;margin:0}
+.dn svg{width:100%;height:100%}
+.dnc{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.dnc b{font:600 34px/1 Fraunces,Georgia,serif;color:#fff}
+.dnc span{font-size:13px;color:#c9bfd1}
+.hlt{margin:14px 0 0;font-size:14px;color:#d2c8da}.hlt b{color:#ffb27a}
+.gdn{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;align-items:center;margin-top:24px;padding:18px;border-radius:16px;background:#17121c;border:1.5px solid #3f3150}
+.ptl{margin-top:26px}
+.pt-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pty{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;background:#120d16;border:1px solid #322840}
+.pty .cy{margin:0;font-weight:700;color:#ffb27a;font-size:15px}
+.pty b{font:600 22px Fraunces,Georgia,serif;color:#fff}
+.seals{display:flex;flex-wrap:wrap;gap:5px}
+.seals i{width:14px;height:14px;border-radius:50%;background:#6fdc8c;box-shadow:0 0 8px rgba(111,220,140,.5)}
+.map{margin-bottom:8px}
+.mapfig{position:relative;height:clamp(240px,26vw,300px);border-radius:12px;overflow:hidden;background-image:radial-gradient(circle,rgba(255,255,255,.08) 1.2px,transparent 1.3px);background-size:18px 18px}
+.mapfig svg{position:absolute;inset:0;width:100%;height:100%}
+.routep{stroke-dasharray:1400;stroke-dashoffset:0}
+.traveller{filter:drop-shadow(0 0 6px #fff)}
+.pin2{position:absolute;width:28px;height:28px;margin:-14px 0 0 -14px;border-radius:50%;border:4px solid;background:#0d0a10;animation:pulse 2.4s ease-in-out infinite;z-index:1}
+.pin2.g{border-color:#6fdc8c;box-shadow:0 0 16px rgba(111,220,140,.5)}.pin2.p{border-color:#c99ae0;box-shadow:0 0 16px rgba(201,154,224,.5);animation-delay:.8s}.pin2.o{border-color:#ff8a3d;background:#ff8a3d;box-shadow:0 0 18px rgba(255,138,61,.6);animation-delay:1.6s}
+.ml{position:absolute;top:74%;padding:8px 12px;border-radius:10px;background:#1e1724;border:1px solid #4a3a5a;white-space:nowrap;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.ml.l{transform:translateX(-18px)}.ml.c{transform:translateX(-50%)}.ml.r{transform:translateX(calc(-100% + 18px));text-align:right}
+.ml b{display:block;font:600 16px Fraunces,Georgia,serif;color:#fff}
+.ml span{display:block;font-size:12.5px;color:#c9bfd1}
+.ml.l{border-top:3px solid #6fdc8c}.ml.c{border-top:3px solid #c99ae0}.ml.r{border-top:3px solid #ff8a3d}
+.rings{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.rg{position:relative;padding:20px;border-radius:16px;background:#17121c;border:1.5px solid #3f3150;text-align:center}
+.rg svg{width:110px;height:110px;display:block;margin:0 auto}
+.rg b{position:absolute;left:0;right:0;top:56px;font:600 30px/1 Fraunces,Georgia,serif;color:#fff}
+.rg span{display:block;margin-top:10px;font-size:14.5px;color:#e6dcec;font-weight:600}
+.bico{width:26px;height:26px;color:#ff8a3d;vertical-align:-5px;margin-right:10px;animation:floaty 4.5s ease-in-out infinite}
+.box:nth-child(2n) .bico{color:#6fdc8c;animation-delay:-2s}
+.tico{width:34px;height:34px;color:#ffb27a;margin-bottom:10px;animation:floaty 4.5s ease-in-out infinite}
+.tiles .card:nth-child(2) .tico{color:#ffcf5a;animation-delay:-1.5s}.tiles .card:nth-child(3) .tico{color:#6fdc8c;animation-delay:-3s}
+.entering .stk{transform-origin:bottom;animation:growy 1s cubic-bezier(.3,.7,.2,1) backwards}
+.entering .col:nth-child(2) .stk{animation-delay:.08s}.entering .col:nth-child(3) .stk{animation-delay:.16s}.entering .col:nth-child(4) .stk{animation-delay:.24s}.entering .col:nth-child(5) .stk{animation-delay:.32s}.entering .col:nth-child(6) .stk{animation-delay:.4s}.entering .col:nth-child(7) .stk{animation-delay:.48s}.entering .col:nth-child(8) .stk{animation-delay:.56s}
+@keyframes growy{from{transform:scaleY(0)}}
+.entering .arc,.entering .ringv{animation:arcin 1.3s cubic-bezier(.3,.7,.2,1) backwards}
+@keyframes arcin{from{stroke-dasharray:0 400}}
+.entering .seals i{animation:popin .45s cubic-bezier(.3,1.6,.5,1) backwards}
+.entering .routep{animation:route 1.8s ease-out backwards}
+@keyframes route{from{stroke-dashoffset:1400}}
+@media(max-width:980px){.viz2{grid-template-columns:minmax(0,1fr)}.rings{grid-template-columns:repeat(2,minmax(0,1fr))}.pt-row{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.colchart{gap:5px;height:160px}.cy{font-size:11.5px}.gdn{grid-template-columns:minmax(0,1fr)}.dn.sm{margin:0 auto}.ml span{display:none}.ml b{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.traveller{display:none}}
+.subh{position:relative;padding-bottom:12px}
+.subh::after{content:"";position:absolute;left:0;bottom:0;width:56px;height:3px;border-radius:2px;background:linear-gradient(90deg,#ff8a3d,#6fdc8c);background-size:200% 100%;animation:slide 4s linear infinite}
+@keyframes slide{to{background-position:-200% 0}}
+.vbox h3{display:flex;align-items:center;gap:10px}
+.vbox h3::before{content:"";width:10px;height:10px;border-radius:50%;background:#ff8a3d;box-shadow:0 0 10px #ff8a3d;animation:pulse 2.4s ease-in-out infinite}
+.vbox,.pat,.prod,.ed,.aw li,.tk,.box,.rg,.st,.latest li{transition:border-color .25s,box-shadow .25s,transform .25s}
+.vbox:hover,.prod:hover,.ed:hover,.tk:hover,.box:hover,.rg:hover,.st:hover,.latest li:hover{border-color:#8a4aa6;box-shadow:0 18px 40px rgba(0,0,0,.4),0 0 0 1px rgba(255,138,61,.15)}
+@media(prefers-reduced-motion:reduce){.subh::after,.vbox h3::before{animation:none}}
+
+/* microscope */
+.scope{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 40px;align-items:center;margin-top:44px;padding:26px;border-radius:20px;background:rgba(18,8,24,.78);border:2px solid #8a4aa6}
+.scopefig{position:relative;aspect-ratio:1/1;max-width:420px;width:100%;justify-self:center;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 45% 40%,#2b1836,#0b060e 72%);box-shadow:0 0 0 10px #1d1124,0 0 0 12px #5a2f6e,0 30px 60px rgba(0,0,0,.5)}
+.scopefig canvas{position:absolute;inset:0;width:100%;height:100%}
+.reticle{position:absolute;inset:0;border-radius:50%;background:linear-gradient(transparent calc(50% - .5px),rgba(255,255,255,.12) calc(50% - .5px),rgba(255,255,255,.12) calc(50% + .5px),transparent calc(50% + .5px)),linear-gradient(90deg,transparent calc(50% - .5px),rgba(255,255,255,.12) calc(50% - .5px),rgba(255,255,255,.12) calc(50% + .5px),transparent calc(50% + .5px));pointer-events:none}
+.phase{position:absolute;left:50%;bottom:9%;transform:translateX(-50%);padding:5px 12px;border-radius:999px;background:rgba(13,10,16,.85);border:1px solid #5a476b;font-size:13px;font-weight:600;color:#fff;white-space:nowrap}
+.scopetxt h3{font:600 26px Fraunces,Georgia,serif;color:#fff}
+.scopetxt p{margin:10px 0 0;color:#e1d8e8;max-width:46ch}
+.via{margin-top:20px}
+.via-h{display:flex;justify-content:space-between;font-weight:600;color:#fff}
+.via-h b{font:600 26px Fraunces,Georgia,serif;color:#ffb27a}
+.via-t{height:12px;border-radius:8px;background:#241b2c;overflow:hidden;margin-top:6px}
+.via-t i{display:block;height:100%;width:100%;border-radius:8px;background:linear-gradient(90deg,#ff8a3d,#ffb27a);transition:width .3s linear}
+.lgd{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:16px 0 0;padding:0;font-size:14px;color:#e6dcec}
+.lgd i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+/* tea steam */
+.prod svg path[stroke="#f7f1ea"]{animation:steam 2.6s ease-in-out infinite}
+@keyframes steam{0%{transform:translateY(4px);opacity:0}40%{opacity:.8}100%{transform:translateY(-8px);opacity:0}}
+/* confetti + trail */
+.conf{position:fixed;width:8px;height:8px;border-radius:2px;pointer-events:none;z-index:70}
+.trail{position:fixed;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;pointer-events:none;z-index:70;transition:opacity .5s}
+@media(max-width:760px){.scope{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.prod svg path{animation:none}}
+.latest .tag{color:#06260f;font-size:12px;font-weight:700}
+.latest .tag.o{color:#2a0f02}
+.latest .tag.p{color:#25092f}
+.ci .mlink{display:block;margin-top:2px;padding-right:56px}
 </style>
 </head>
 <body>
@@ -334,7 +453,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 
 <nav aria-label="Main">
   <div class="wrap">
-    <a class="me" href="#home">Dr. Sameena <i>M.</i> Lone</a>
+    <a class="me" href="#home">Dr. Sameena M. Lone</a>
     <ul>
       <li><a href="#about">About</a></li>
       <li><a href="#research">Research</a></li>
@@ -355,7 +474,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
   <div class="wrap">
     <div class="top">
       <div>
-        <h1><small>Dr.</small>Sameena <em>Maqbool</em> Lone</h1>
+        <h1><small>Dr.</small>Sameena Maqbool Lone</h1>
         <p class="rot" aria-live="polite"><span class="rdot"></span><span id="rot">Cancer biology</span><span class="caret"></span></p>
         <p class="role">I turn <b>plant bioactives</b> into evidence, and evidence into <b>therapies, diagnostics and products</b>, across molecular biology, cancer biology and plant biotechnology.</p>
         <div class="cta"><a class="btn pri" href="#research">Explore research</a><a class="btn" href="#publications">Publications</a><a class="btn" href="#contact">Get in touch</a></div>
@@ -427,6 +546,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
       <div><b>Deliver</b><span>Formulations, diagnostic devices, patents and products</span></div>
     </div>
     <div class="pk" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="scope" aria-label="Animation: cancer cells under a microscope responding to a plant extract">
+      <div class="scopefig"><canvas id="scope"></canvas><div class="reticle"></div><span class="phase" id="phase">Untreated cancer cells</span></div>
+      <div class="scopetxt">
+        <h3>Under the microscope</h3>
+        <p>A live sketch of what her anticancer assays measure: a plant extract is added to cultured cancer cells, and the share of cells still alive drops as the extract takes effect.</p>
+        <div class="via"><div class="via-h"><span>Viable cells</span><b id="viab">100%</b></div><div class="via-t"><i id="viabar"></i></div></div>
+        <ul class="lgd"><li><i style="background:#ff8a3d"></i>Cancer cell</li><li><i style="background:#6fdc8c"></i>Plant extract</li><li><i style="background:#7a5a8f"></i>Dying cell</li></ul>
+      </div>
+    </div>
     <div class="pillars">
       <article class="pil">
         <div class="pfig"><svg viewBox="0 0 440 230" role="img" aria-label="Dose-response curve beside a well plate">
@@ -556,12 +684,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
     </ol>
     <h3 class="subh">Education</h3>
     <div class="edu">
+      <div class="ed"><div class="sc">JST</div><h3>LOTUS ASPIRE Fellowship</h3><p>Gifu University, Japan · Cancer biology, molecular biology and plant biotechnology.</p><p class="y">2027 – 2029</p></div>
+      <div class="ed"><div class="sc">IPDF</div><h3>Postdoctoral Fellowship</h3><p>IIT Guwahati · Cancer biology, molecular biology and plant biotechnology. Satisfactory.</p><p class="y">2025 – 2026</p></div>
       <div class="ed gold"><div class="sc">9.24<small>/10</small></div><h3>Ph.D. Vegetable Science (Gold Medalist)</h3><p>SKUAST-Kashmir · Vegetable genetics, plant breeding, plant biotechnology and biochemistry. Thesis on morpho-molecular characterization and nutraceutical profiling of carrot genotypes (Daucus spp.).</p><p class="y">2021 – 2024</p></div>
+      <div class="ed"><div class="sc">56.89<small>%</small></div><h3>ASRB NET (ICAR)</h3><p>Agricultural Scientists Recruitment Board, New Delhi · Vegetable Science.</p><p class="y">2023</p></div>
       <div class="ed"><div class="sc">8.98<small>/10</small></div><h3>M.Sc. Horticulture (Vegetable Science)</h3><p>SKUAST-Kashmir · Thesis on heterosis and combining ability in cherry tomato (Solanum spp.).</p><p class="y">2018 – 2021</p></div>
       <div class="ed"><div class="sc">8.85<small>/10</small></div><h3>B.Sc. (Hons.) Horticulture</h3><p>SKUAST-Kashmir.</p><p class="y">2014 – 2018</p></div>
-      <div class="ed"><div class="sc">56.89<small>%</small></div><h3>ASRB NET (ICAR)</h3><p>Agricultural Scientists Recruitment Board, New Delhi · Vegetable Science.</p><p class="y">2023</p></div>
-      <div class="ed"><div class="sc">IPDF</div><h3>Postdoctoral Fellowship</h3><p>IIT Guwahati · Cancer biology, molecular biology and plant biotechnology. Satisfactory.</p><p class="y">2025 – 2026</p></div>
-      <div class="ed"><div class="sc">JST</div><h3>LOTUS ASPIRE Fellowship</h3><p>Gifu University, Japan · Cancer biology, molecular biology and plant biotechnology.</p><p class="y">2027 – 2029</p></div>
     </div>
   </div>
 </section>
@@ -606,11 +734,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 <section id="contact" class="view band contact">
   <div class="wrap cw">
     <div>
-      <p class="kick">Contact</p>
-      <h2>Let's <em>collaborate</em>.</h2>
-      <p class="lead">Open to collaboration on plant-derived therapeutics, cancer and fibrosis biology, molecular diagnostics, and translating research into products.</p>
-      <a class="cmail" href="mailto:sameenalone77@gmail.com">sameenalone77@gmail.com</a>
-      <div class="cta"><button class="btn pri" type="button" data-copy="sameenalone77@gmail.com">Copy email</button></div>
+      <svg class="cleaf" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="none" stroke="#ff8a3d" stroke-width="1.5" stroke-dasharray="4 7" class="orbit"/><path d="M60 92C60 70 62 48 60 28" stroke="#6fdc8c" stroke-width="3" fill="none"/><path d="M60 46C34 40 26 64 34 80C52 82 64 66 60 46Z" fill="#6fdc8c"/><path d="M61 66C86 58 96 80 86 94C68 96 58 82 61 66Z" fill="#3fae66"/><circle cx="60" cy="24" r="7" fill="#ff8a3d"/></svg>
+      <h2>Get in touch</h2>
+      <p class="lead">For research collaborations, invited talks, licensing of patented innovations, or student enquiries in cancer biology, molecular biology and plant biotechnology.</p>
+      <ul class="topics"><li>Plant-derived therapeutics</li><li>Cancer &amp; fibrosis biology</li><li>Molecular diagnostics</li><li>Patents &amp; licensing</li></ul>
+      <div class="cta"><a class="btn pri" href="mailto:sameenalone77@gmail.com">Send an email</a><a class="btn" href="https://scholar.google.com/citations?user=O_K374YAAAAJ&amp;hl=en">Google Scholar</a></div>
       <div class="locs">
         <div><span class="pin g"></span><b>Roots</b><span>Srinagar, Jammu &amp; Kashmir, India</span></div>
         <div><span class="pin p"></span><b>Now</b><span>IIT Guwahati, Assam, India</span></div>
@@ -618,8 +746,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
       </div>
     </div>
     <div class="cg">
-      <a class="ci" href="mailto:sameenalone77@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6.5L12 13l8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><small>Email</small><strong>sameenalone77@gmail.com</strong></a>
-      <a class="ci" href="mailto:drsameenalone95@iitg.ac.in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6 11.2V16c2 2 10 2 12 0v-4.8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><small>Institute email</small><strong>drsameenalone95@iitg.ac.in</strong></a>
+      <div class="ci em"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6.5L12 13l8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><button class="cpy" type="button" data-copy="sameenalone77@gmail.com" aria-label="Copy sameenalone77@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V6a2 2 0 00-2-2H6a2 2 0 00-2 2v8a2 2 0 002 2h2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button><small>Primary email</small><a class="mlink" href="mailto:sameenalone77@gmail.com">sameenalone77@gmail.com</a></div>
+      <div class="ci em"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6.5L12 13l8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><button class="cpy" type="button" data-copy="drsameenaloneskuast@gmail.com" aria-label="Copy drsameenaloneskuast@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V6a2 2 0 00-2-2H6a2 2 0 00-2 2v8a2 2 0 002 2h2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button><small>Alternate email</small><a class="mlink" href="mailto:drsameenaloneskuast@gmail.com">drsameenaloneskuast@gmail.com</a></div>
+      <a class="ci" href="https://scholar.google.com/citations?user=O_K374YAAAAJ&amp;hl=en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-6 10 6-10 6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="16" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><small>Publications</small><strong>Google Scholar</strong></a>
+      <a class="ci" href="https://www.researchgate.net/profile/Sameena-Lone"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 17V7h4a3 3 0 010 6H8m4 0l4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><small>Research network</small><strong>ResearchGate</strong></a>
+      <a class="ci" href="https://orcid.org/0000-0003-0172-9007"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 9v7M8.5 7v.01M11.5 9h2.2a3.5 3.5 0 010 7h-2.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><small>Researcher ID</small><strong>ORCID 0000-0003-0172-9007</strong></a>
       <div class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><small>Based at</small><strong>IIT Guwahati, Assam, India</strong></div>
     </div>
   </div>
@@ -829,6 +960,136 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
   { let w = ''; for (let r = 0; r < 4; r++) for (let c = 0; c < 6; c++) { const v = (c / 5); const col = c < 2 ? '#ff8a3d' : c < 4 ? '#ffb27a' : '#6fdc8c'; w += `<circle class="well" style="animation-delay:${(r * 6 + c) * .12}s" cx="${22 + c * 25}" cy="${22 + r * 25}" r="9" fill="${col}" opacity="${(1 - v * .7).toFixed(2)}"/>`; } $('#wells').innerHTML = w; }
   { let g = ''; const lanes = 6, pos = [[30,62,100],[30,80,118],[46,62,130],[30,96],[46,80,118],[62,100,130]]; for (let l = 0; l < lanes; l++) { const x = 14 + l * 26; g += `<rect x="${x}" y="8" width="18" height="6" rx="1" fill="#3f8f5b"/>`; pos[l].forEach((y, k) => { g += `<rect class="band" style="animation-delay:${(l * .25 + k * .15).toFixed(2)}s" x="${x}" y="${y}" width="18" height="5" rx="2" fill="${l === 0 ? '#f7f1ea' : '#a9efbd'}"/>`; }); } $('#gel').innerHTML = g; }
 
+
+  /* ---------- extra figures ---------- */
+  const inWrap = (id, html, before) => { const sec = document.getElementById(id), w = [...sec.children].find(c => c.classList && c.classList.contains('wrap')); const d = document.createElement('div'); d.innerHTML = html; const el = d.firstElementChild; if (before) w.insertBefore(el, w.querySelector(before)); else w.prepend(el); return el; };
+  // publications: per-year stacked columns + type donut
+  {
+    const yrs = []; for (let y = 2019; y <= 2026; y++) yrs.push(y);
+    const by = yrs.map(y => ({y, a: P.filter(p => p.y === y && p.t === 'a').length, b: P.filter(p => p.y === y && p.t === 'b').length, c: P.filter(p => p.y === y && p.t === 'c').length}));
+    const mx = Math.max(...by.map(o => o.a + o.b + o.c));
+    const cols = by.map(o => { const t = o.a + o.b + o.c; return `<div class="col"><span class="cv">${t}</span><div class="stk" style="height:${t / mx * 100}%">${o.c ? `<i class="c" style="flex:${o.c}"></i>` : ''}${o.b ? `<i class="b" style="flex:${o.b}"></i>` : ''}${o.a ? `<i class="a" style="flex:${o.a}"></i>` : ''}</div><span class="cy">${o.y}</span></div>`; }).join('');
+    const tot = P.length, seg = [[cnt.a,'#ff8a3d','Articles'],[cnt.b,'#6fdc8c','Books'],[cnt.c,'#c99ae0','Chapters']];
+    let off = 0; const R = 54, Cc = 2 * Math.PI * R;
+    const arcs = seg.map(s => { const L = s[0] / tot * Cc; const a = `<circle class="arc" r="${R}" cx="70" cy="70" fill="none" stroke="${s[1]}" stroke-width="20" stroke-dasharray="${L.toFixed(1)} ${(Cc - L).toFixed(1)}" stroke-dashoffset="${(-off).toFixed(1)}" transform="rotate(-90 70 70)"/>`; off += L; return a; }).join('');
+    inWrap('publications', `<div class="viz2"><div class="vbox"><h3>Output by year</h3><div class="colchart">${cols}</div><div class="lg"><span><i style="background:#ff8a3d"></i>Articles</span><span><i style="background:#6fdc8c"></i>Books</span><span><i style="background:#c99ae0"></i>Chapters</span></div></div><div class="vbox donutbox"><h3>By type</h3><div class="dn"><svg viewBox="0 0 140 140" aria-hidden="true"><circle r="${R}" cx="70" cy="70" fill="none" stroke="#241b2c" stroke-width="20"/>${arcs}</svg><div class="dnc"><b data-count="${tot}">${tot}</b><span>outputs</span></div></div><div class="lg col1">${seg.map(s => `<span><i style="background:${s[1]}"></i>${s[2]}<b>${s[0]}</b></span>`).join('')}</div><p class="hlt">Highest impact factor: <b>5.40</b>, Journal of Ethnopharmacology</p></div></div>`, '.ptools');
+  }
+  // innovation: count-up on stats + patents per year
+  $$('#innovation .st b').forEach(b => b.dataset.count = b.textContent);
+  {
+    const yr = {2024: 1, 2025: 2, 2026: 8};
+    inWrap('innovation', `<div class="vbox ptl"><h3>Patents granted by year</h3><div class="pt-row">${Object.entries(yr).map(([y, n]) => `<div class="pty"><span class="cy">${y}</span><div class="seals">${Array.from({length: n}, (_, i) => `<i style="animation-delay:${(.2 + i * .12).toFixed(2)}s"></i>`).join('')}</div><b>${n}</b></div>`).join('')}</div></div>`, '.subh');
+  }
+  // grants: donut by agency + count-up
+  {
+    const ag = [['DBT-BIRAC',50,'#ff8a3d'],['MoHUA',20,'#6fdc8c'],['RKVY-RAFTAAR',10,'#ffb27a'],['DST (NIDHI, ITBI, JKSTIC)',6,'#c99ae0'],['NABARD',3,'#a9efbd']];
+    const T = ag.reduce((s, a) => s + a[1], 0), R = 54, Cc = 2 * Math.PI * R; let off = 0;
+    const arcs = ag.map(a => { const L = a[1] / T * Cc; const s = `<circle class="arc" r="${R}" cx="70" cy="70" fill="none" stroke="${a[2]}" stroke-width="20" stroke-dasharray="${L.toFixed(1)} ${(Cc - L).toFixed(1)}" stroke-dashoffset="${(-off).toFixed(1)}" transform="rotate(-90 70 70)"/>`; off += L; return s; }).join('');
+    const left = document.querySelector('.gtot > div');
+    left.insertAdjacentHTML('beforeend', `<div class="gdn"><div class="dn sm"><svg viewBox="0 0 140 140" aria-hidden="true"><circle r="${R}" cx="70" cy="70" fill="none" stroke="#241b2c" stroke-width="20"/>${arcs}</svg><div class="dnc"><b data-count="8">8</b><span>grants</span></div></div><div class="lg col1">${ag.map(a => `<span><i style="background:${a[2]}"></i>${a[0]}<b>₹${a[1]}L</b></span>`).join('')}</div></div>`);
+    const num = document.querySelector('.gtot .num'); num.innerHTML = '$<span data-count="107">107</span>K<small>approx.</small>';
+  }
+  // journey: route map
+  inWrap('journey', `<div class="vbox map"><h3>From Kashmir to Japan</h3><div class="mapfig"><svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#6fdc8c"/><stop offset=".5" stop-color="#c99ae0"/><stop offset="1" stop-color="#ff8a3d"/></linearGradient></defs>
+      <g stroke="#f7f1ea" stroke-opacity=".25" stroke-width="2" stroke-dasharray="3 6" vector-effect="non-scaling-stroke"><path d="M80 150V222"/><path d="M450 170V222"/><path d="M920 90V222"/></g>
+      <path d="M80 150C200 40 360 60 450 170C560 120 760 30 920 90" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="16" vector-effect="non-scaling-stroke"/>
+      <path id="routeP" d="M80 150C200 40 360 60 450 170C560 120 760 30 920 90" fill="none" stroke="url(#rg)" stroke-width="4" stroke-linecap="round" class="routep" vector-effect="non-scaling-stroke"/>
+      <circle r="8" fill="#fff" class="traveller"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#routeP"/></animateMotion></circle></svg>
+      <i class="pin2 g" style="left:8%;top:50%"></i><i class="pin2 p" style="left:45%;top:56.7%"></i><i class="pin2 o" style="left:92%;top:30%"></i>
+      <div class="ml l" style="left:8%"><b>Srinagar</b><span>SKUAST-Kashmir · 2014–2025</span></div>
+      <div class="ml c" style="left:45%"><b>Guwahati</b><span>IIT Guwahati · 2025–2026</span></div>
+      <div class="ml r" style="left:92%"><b>Gifu, Japan</b><span>Gifu University · 2027–2029</span></div></div></div>`, '.subh');
+  // honours: per-year chart
+  {
+    const ys = {}; AW.forEach(a => ys[a[0]] = (ys[a[0]] || 0) + 1); ys['2026'] = (ys['2026'] || 0) + 3; FEL.forEach(f => { if (/^\d{4}$/.test(f[0])) ys[f[0]] = (ys[f[0]] || 0) + 1; });
+    const ks = Object.keys(ys).sort(), mx = Math.max(...Object.values(ys));
+    inWrap('honours', `<div class="vbox"><h3>Recognition by year</h3><div class="colchart hon">${ks.map(k => `<div class="col"><span class="cv">${ys[k]}</span><div class="stk" style="height:${ys[k] / mx * 100}%"><i class="g" style="flex:1"></i></div><span class="cy">${k}</span></div>`).join('')}</div></div>`, '.hl');
+  }
+  // talks: rings
+  {
+    const rs = [['Oral presentations', OR.length, 5, '#ff8a3d'], ['Posters', PO.length, 6, '#6fdc8c'], ['Conferences', CF.length, 14, '#c99ae0'], ['Trainings', TR.length, 14, '#ffb27a']];
+    const R = 40, Cc = 2 * Math.PI * R;
+    inWrap('talks', `<div class="rings">${rs.map(r => `<div class="rg"><svg viewBox="0 0 100 100" aria-hidden="true"><circle r="${R}" cx="50" cy="50" fill="none" stroke="#241b2c" stroke-width="9"/><circle class="ringv" r="${R}" cx="50" cy="50" fill="none" stroke="${r[3]}" stroke-width="9" stroke-linecap="round" stroke-dasharray="${(r[1] / r[2] * Cc).toFixed(1)} ${Cc.toFixed(1)}" transform="rotate(-90 50 50)"/></svg><b data-count="${r[1]}">${r[1]}</b><span>${r[0]}</span></div>`).join('')}</div>`, '.subh');
+  }
+  // service box icons
+  {
+    const ic = ['<path d="M5 4h10l4 4v12H5z M15 4v4h4 M8 13l3 3 5-6" />','<path d="M3 9l9-5 9 5-9 5z M7 11v5c3 2 7 2 10 0v-5" />','<circle cx="9" cy="9" r="3.5"/><circle cx="16" cy="11" r="2.8"/><path d="M3 20c.8-3.5 3.2-5.5 6-5.5s5.2 2 6 5.5M14 15c3 0 5 1.8 6 5" />','<path d="M12 21C6 16 3 12.5 3 9a4.5 4.5 0 019-1.5A4.5 4.5 0 0121 9c0 3.5-3 7-9 12z"/>'];
+    $$('#service .box h3').forEach((h, i) => h.insertAdjacentHTML('afterbegin', `<svg class="bico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ic[i]}</svg>`));
+  }
+  // about tiles icons
+  {
+    const ti = ['<circle cx="12" cy="12" r="8"/><circle cx="10" cy="10" r="3"/><circle cx="15.5" cy="15" r="1.2"/>','<circle cx="12" cy="9" r="5"/><path d="M8.5 13l-2 8 5.5-3 5.5 3-2-8"/>','<path d="M4 20c4-1 6-4 8-8M12 12c1-5 5-8 8-8-1 5-4 8-8 8zM12 12c-4 0-7-2-8-6 4 0 7 2 8 6z"/>'];
+    $$('.tiles .card').forEach((c, i) => c.insertAdjacentHTML('afterbegin', `<svg class="tico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ti[i]}</svg>`));
+  }
+  // count-up
+  const countUp = sec => { const els = [...sec.querySelectorAll('[data-count]')]; if (!els.length) return; const tok = {}; sec.__ct = tok; const t0 = performance.now(); const f = now => { if (sec.__ct !== tok || tok.done) return; const k = Math.min(1, (now - t0) / 1300), e = 1 - Math.pow(1 - k, 3); els.forEach(el => el.textContent = Math.round(+el.dataset.count * e)); if (k < 1) requestAnimationFrame(f); else tok.done = true; }; requestAnimationFrame(f); setTimeout(() => { if (sec.__ct !== tok) return; tok.done = true; els.forEach(el => el.textContent = el.dataset.count); }, 1600); };
+  window.__count = countUp;
+
+  /* ---------- research animations ---------- */
+  // microscope: cells + extract wave
+  {
+    const cv = $('#scope'), vb = $('#viab'), bar = $('#viabar'), ph = $('#phase');
+    if (cv && cv.getContext) {
+      const cx = cv.getContext('2d'); let W = 0, cells = [], drops = [], t0 = performance.now(), last = 0;
+      const mk = () => ({x: Math.random(), y: Math.random(), r: .035 + Math.random() * .03, vx: (Math.random() - .5) * .0008, vy: (Math.random() - .5) * .0008, a: Math.random() * 7, dead: 0, wob: Math.random() * 7});
+      const reset = () => { cells = Array.from({length: 30}, mk).filter(c => (c.x - .5) ** 2 + (c.y - .5) ** 2 < .17); drops = []; t0 = performance.now(); };
+      const size = () => { const d = Math.min(window.devicePixelRatio || 1, 2); W = cv.clientWidth; cv.width = W * d; cv.height = W * d; cx.setTransform(d, 0, 0, d, 0, 0); };
+      new ResizeObserver(size).observe(cv); reset();
+      const sec = document.getElementById('research');
+      const blob = (x, y, r, wob, col, nuc) => { cx.beginPath(); for (let i = 0; i <= 24; i++) { const th = i / 24 * Math.PI * 2, rr = r * (1 + .08 * Math.sin(th * 3 + wob)); const px = x + rr * Math.cos(th), py = y + rr * Math.sin(th); i ? cx.lineTo(px, py) : cx.moveTo(px, py); } cx.closePath(); cx.fillStyle = col; cx.fill(); cx.lineWidth = 1.5; cx.strokeStyle = 'rgba(255,255,255,.35)'; cx.stroke(); cx.beginPath(); cx.arc(x - r * .15, y - r * .1, r * .38, 0, 7); cx.fillStyle = nuc; cx.fill(); };
+      const step = now => {
+        if (sec.classList.contains('on') && W && now - last > 30) {
+          last = now; const T = (now - t0) / 1000; cx.clearRect(0, 0, W, W);
+          let phase = T < 3 ? 0 : T < 9 ? 1 : T < 12 ? 2 : 3;
+          if (phase === 1 && Math.random() < .5 && drops.length < 160) drops.push({x: .5 + (Math.random() - .5) * .08, y: .08, vx: (Math.random() - .5) * .006, vy: .004 + Math.random() * .004, l: 1});
+          drops.forEach(d => { d.x += d.vx; d.y += d.vy; d.vx *= .99; d.vy *= .985; d.vx += (Math.random() - .5) * .0012; d.l -= .004; });
+          drops = drops.filter(d => d.l > 0);
+          drops.forEach(d => { cx.beginPath(); cx.arc(d.x * W, d.y * W, 2.6, 0, 7); cx.fillStyle = `rgba(111,220,140,${(d.l * .8).toFixed(2)})`; cx.fill(); });
+          cells.forEach(c => {
+            c.x += c.vx; c.y += c.vy; c.a += .03; c.wob += .04;
+            if ((c.x - .5) ** 2 + (c.y - .5) ** 2 > .17) { c.vx *= -1; c.vy *= -1; }
+            if (phase >= 1 && !c.dead && drops.some(d => (d.x - c.x) ** 2 + (d.y - c.y) ** 2 < (c.r * 1.3) ** 2) && Math.random() < .06) c.dead = .001;
+            if (c.dead) c.dead = Math.min(1, c.dead + .012);
+            const k = c.dead, r = c.r * W * (1 - .45 * k);
+            const col = k ? `rgba(${Math.round(255 - 133 * k)},${Math.round(138 - 48 * k)},${Math.round(61 + 82 * k)},${(1 - .55 * k).toFixed(2)})` : 'rgba(255,138,61,.92)';
+            blob(c.x * W, c.y * W, r, c.wob, col, k ? `rgba(42,18,54,${(1 - .5 * k).toFixed(2)})` : '#5a2470');
+            if (k > .5) { for (let i = 0; i < 3; i++) { cx.beginPath(); cx.arc(c.x * W + Math.cos(c.a + i * 2) * r * 1.4, c.y * W + Math.sin(c.a + i * 2) * r * 1.4, 2, 0, 7); cx.fillStyle = 'rgba(122,90,143,.7)'; cx.fill(); } }
+          });
+          const alive = cells.filter(c => c.dead < .5).length, pct = Math.round(alive / cells.length * 100);
+          vb.textContent = pct + '%'; bar.style.width = pct + '%';
+          ph.textContent = ['Untreated cancer cells', 'Plant extract added', 'Cells responding', 'Measuring viability'][phase];
+          if (T > 15) reset();
+        }
+        requestAnimationFrame(step);
+      };
+      if (!RM) requestAnimationFrame(step); else { size(); cells.forEach(c => blob(c.x * W, c.y * W, c.r * W, 0, '#ff8a3d', '#5a2470')); }
+    }
+  }
+  // hero: add drifting molecules to spores canvas layer
+  {
+    const cv2 = document.createElement('canvas'); cv2.id = 'mols'; cv2.setAttribute('aria-hidden', 'true'); cv2.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;pointer-events:none';
+    const hero = $('#home'); hero.insertBefore(cv2, hero.firstChild.nextSibling);
+    if (!RM && cv2.getContext) {
+      const cx = cv2.getContext('2d'); let W = 0, H = 0, M = [];
+      const size = () => { const d = Math.min(window.devicePixelRatio || 1, 2); W = cv2.clientWidth; H = cv2.clientHeight; cv2.width = W * d; cv2.height = H * d; cx.setTransform(d, 0, 0, d, 0, 0); M = Array.from({length: Math.round(Math.min(9, W / 160))}, () => ({x: Math.random() * W, y: Math.random() * H, s: 12 + Math.random() * 14, r: Math.random() * 7, vr: (Math.random() - .5) * .004, vy: .12 + Math.random() * .15, c: Math.random() < .5 ? '255,178,122' : '169,239,189'})); };
+      new ResizeObserver(size).observe(cv2);
+      const loop = () => { if (hero.classList.contains('on') && W) { cx.clearRect(0, 0, W, H); M.forEach(m => { m.y -= m.vy; m.r += m.vr; if (m.y < -40) { m.y = H + 40; m.x = Math.random() * W; } cx.save(); cx.translate(m.x, m.y); cx.rotate(m.r); cx.strokeStyle = `rgba(${m.c},.22)`; cx.lineWidth = 1.4; cx.beginPath(); for (let i = 0; i <= 6; i++) { const a = i / 6 * Math.PI * 2; i ? cx.lineTo(m.s * Math.cos(a), m.s * Math.sin(a)) : cx.moveTo(m.s, 0); } cx.stroke(); cx.beginPath(); cx.moveTo(m.s, 0); cx.lineTo(m.s * 1.8, 0); cx.stroke(); cx.beginPath(); cx.arc(m.s * 1.8, 0, 3, 0, 7); cx.fillStyle = `rgba(${m.c},.35)`; cx.fill(); cx.restore(); }); } requestAnimationFrame(loop); };
+      requestAnimationFrame(loop);
+    }
+  }
+  // honours: confetti burst on hover/tap of highlight cards
+  if (!RM) {
+    const cols = ['#ff8a3d', '#6fdc8c', '#ffcf5a', '#c99ae0', '#ffb27a'];
+    $$('.hc').forEach(c => { let busy = false; const burst = () => { if (busy) return; busy = true; setTimeout(() => busy = false, 1200); const r = c.getBoundingClientRect(); for (let i = 0; i < 26; i++) { const p = document.createElement('i'); p.className = 'conf'; p.style.background = cols[i % cols.length]; p.style.left = (r.left + r.width / 2) + 'px'; p.style.top = (r.top + 30) + 'px'; document.body.appendChild(p); const a = Math.random() * Math.PI * 2, d = 60 + Math.random() * 120; const an = p.animate([{transform: 'translate(0,0) rotate(0)', opacity: 1}, {transform: `translate(${Math.cos(a) * d}px,${Math.sin(a) * d + 80}px) rotate(${Math.random() * 720}deg)`, opacity: 0}], {duration: 900 + Math.random() * 500, easing: 'cubic-bezier(.2,.7,.3,1)'}); an.onfinish = () => p.remove(); } }; c.addEventListener('pointerenter', burst); c.addEventListener('click', burst); });
+  }
+  // cursor: double-helix trail (mouse only)
+  if (!RM && window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    const N = 14, dots = Array.from({length: N}, (_, i) => { const d = document.createElement('i'); d.className = 'trail'; d.style.background = i % 2 ? '#6fdc8c' : '#ff8a3d'; d.style.opacity = 0; document.body.appendChild(d); return d; });
+    const pts = []; let mx = -99, my = -99, tt = 0, idle = 0;
+    window.addEventListener('pointermove', e => { mx = e.clientX; my = e.clientY; idle = 0; }, {passive: true});
+    const loop = () => { tt += .18; idle++; pts.unshift([mx, my]); pts.length = N * 2; dots.forEach((d, i) => { const p = pts[i * 2] || pts[pts.length - 1]; if (!p) return; const s = (i % 2 ? 1 : -1) * 6 * Math.sin(tt - i * .5); d.style.transform = `translate(${p[0] + s}px,${p[1] - s * .6}px) scale(${(1 - i / N).toFixed(2)})`; d.style.opacity = idle > 40 ? 0 : ((1 - i / N) * .7).toFixed(2); }); requestAnimationFrame(loop); };
+    requestAnimationFrame(loop);
+  }
   /* ---------- pages ---------- */
   const V = ['home','about','research','publications','innovation','grants','journey','honours','talks','service','contact'];
   const N = {home:'About',about:'Research',research:'Publications',publications:'Patents & Products',innovation:'Grants',grants:'Journey',journey:'Honours',honours:'Talks',talks:'Service',service:'Contact',contact:'Home'};
@@ -846,10 +1107,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
     d.appendChild(a); el.appendChild(d);
   });
 
-  const SEL = '.pagehead .crumb, .pagehead h1, .top > div > *, .ptt, .helix, .hkey, .ab > div, .say, .route li, .tiles .card, .chips li, .latest li, .subh, .rs > .wrap > h2, .big, .flow div, .pil, .ptools, .pub, .stats .st, .pat, .prod, .cps li, .gtot > div, .bar, .line li, .ed, .hc, .aw li, .tk, .box, .cw > div > *, .ci';
+  const SEL = '.scope, .vbox, .rings .rg, .gdn, .pagehead .crumb, .pagehead h1, .top > div > *, .ptt, .helix, .hkey, .ab > div, .say, .route li, .tiles .card, .chips li, .latest li, .subh, .rs > .wrap > h2, .big, .flow div, .pil, .ptools, .pub, .stats .st, .pat, .prod, .cps li, .gtot > div, .bar, .line li, .ed, .hc, .aw li, .tk, .box, .cw > div > *, .ci';
   const stagger = els => { let i = 0; [...els].forEach(el => { el.classList.remove('rise'); void el.offsetWidth; el.style.animationDelay = Math.min(i++ * 45, 900) + 'ms'; el.classList.add('rise'); }); clearTimeout(window.__rt); window.__rt = setTimeout(() => $$('.rise').forEach(el => el.classList.remove('rise')), 2000); };
   window.__stagger = stagger;
-  const anim = v => { if (RM) return; const sec = document.getElementById(v); if (!sec) return; $$('.entering').forEach(x => x.classList.remove('entering')); void sec.offsetWidth; sec.classList.add('entering'); clearTimeout(window.__et); window.__et = setTimeout(() => sec.classList.remove('entering'), 2300); stagger(sec.querySelectorAll(SEL)); };
+  const anim = v => { if (RM) return; const sec = document.getElementById(v); if (!sec) return; $$('.entering').forEach(x => x.classList.remove('entering')); void sec.offsetWidth; sec.classList.add('entering'); clearTimeout(window.__et); window.__et = setTimeout(() => sec.classList.remove('entering'), 2300); stagger(sec.querySelectorAll(SEL)); if (window.__count) window.__count(sec); };
 
   const wp = $('#wipe');
   const show = first => {
@@ -864,7 +1125,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
   show(true);
 
   /* copy */
-  $$('[data-copy]').forEach(b => b.addEventListener('click', async () => { const t = b.textContent; try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Copied'; } catch (e) { b.textContent = 'Select it above'; } setTimeout(() => { b.textContent = t; }, 1800); }));
+  $$('[data-copy]').forEach(b => b.addEventListener('click', async () => { const t = b.innerHTML; let ok = true; try { await navigator.clipboard.writeText(b.dataset.copy); } catch (e) { ok = false; } if (b.classList.contains('cpy')) { b.classList.toggle('ok', ok); b.innerHTML = ok ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>' : t; b.setAttribute('aria-label', ok ? 'Copied' : 'Copy failed'); } else { b.textContent = ok ? 'Copied' : 'Select it above'; } setTimeout(() => { b.innerHTML = t; b.classList.remove('ok'); b.setAttribute('aria-label', 'Copy ' + b.dataset.copy); }, 1800); }));
 
   /* progress */
   const pg = $('#prog');
